@@ -1,0 +1,2556 @@
+Date,State,Consumption_MU
+2023-01-01,Maharashtra,126.34
+2023-01-02,Maharashtra,140.7
+2023-01-03,Maharashtra,140.35
+2023-01-04,Maharashtra,147.72
+2023-01-05,Maharashtra,131.87
+2023-01-06,Maharashtra,132.48
+2023-01-07,Maharashtra,132.07
+2023-01-08,Maharashtra,128.6
+2023-01-09,Maharashtra,111.77
+2023-01-10,Maharashtra,147.45
+2023-01-11,Maharashtra,146.17
+2023-01-12,Maharashtra,122.82
+2023-01-13,Maharashtra,133.83
+2023-01-14,Maharashtra,130.74
+2023-01-15,Maharashtra,131.19
+2023-01-16,Maharashtra,116.88
+2023-01-17,Maharashtra,132.04
+2023-01-18,Maharashtra,144.37
+2023-01-19,Maharashtra,164.04
+2023-01-20,Maharashtra,142.44
+2023-01-21,Maharashtra,139.78
+2023-01-22,Maharashtra,133.45
+2023-01-23,Maharashtra,132.66
+2023-01-24,Maharashtra,148.19
+2023-01-25,Maharashtra,141.68
+2023-01-26,Maharashtra,132.47
+2023-01-27,Maharashtra,128.67
+2023-01-28,Maharashtra,137.32
+2023-01-29,Maharashtra,133.66
+2023-01-30,Maharashtra,138.99
+2023-01-31,Maharashtra,136.81
+2023-02-01,Maharashtra,143.05
+2023-02-02,Maharashtra,126.56
+2023-02-03,Maharashtra,150.19
+2023-02-04,Maharashtra,167.11
+2023-02-05,Maharashtra,151.31
+2023-02-06,Maharashtra,141.62
+2023-02-07,Maharashtra,148.3
+2023-02-08,Maharashtra,129.45
+2023-02-09,Maharashtra,123.76
+2023-02-10,Maharashtra,147.39
+2023-02-11,Maharashtra,134.33
+2023-02-12,Maharashtra,126.29
+2023-02-13,Maharashtra,131.01
+2023-02-14,Maharashtra,128.57
+2023-02-15,Maharashtra,141.27
+2023-02-16,Maharashtra,145.8
+2023-02-17,Maharashtra,148.91
+2023-02-18,Maharashtra,149.03
+2023-02-19,Maharashtra,147.7
+2023-02-20,Maharashtra,138.13
+2023-02-21,Maharashtra,134.02
+2023-02-22,Maharashtra,125.23
+2023-02-23,Maharashtra,151.36
+2023-02-24,Maharashtra,138.64
+2023-02-25,Maharashtra,136.37
+2023-02-26,Maharashtra,152.33
+2023-02-27,Maharashtra,131.6
+2023-02-28,Maharashtra,148.99
+2023-03-01,Maharashtra,143.66
+2023-03-02,Maharashtra,130.37
+2023-03-03,Maharashtra,140.05
+2023-03-04,Maharashtra,150.59
+2023-03-05,Maharashtra,148.87
+2023-03-06,Maharashtra,155.92
+2023-03-07,Maharashtra,144.41
+2023-03-08,Maharashtra,174.8
+2023-03-09,Maharashtra,131.93
+2023-03-10,Maharashtra,137.2
+2023-03-11,Maharashtra,140.64
+2023-03-12,Maharashtra,127.11
+2023-03-13,Maharashtra,151.78
+2023-03-14,Maharashtra,150.45
+2023-03-15,Maharashtra,141.66
+2023-03-16,Maharashtra,136.18
+2023-03-17,Maharashtra,126.62
+2023-03-18,Maharashtra,133.74
+2023-03-19,Maharashtra,149.12
+2023-03-20,Maharashtra,139.62
+2023-03-21,Maharashtra,137.53
+2023-03-22,Maharashtra,146.86
+2023-03-23,Maharashtra,153.49
+2023-03-24,Maharashtra,144.53
+2023-03-25,Maharashtra,145.16
+2023-03-26,Maharashtra,155.79
+2023-03-27,Maharashtra,143.88
+2023-03-28,Maharashtra,139.09
+2023-03-29,Maharashtra,148.97
+2023-03-30,Maharashtra,139.72
+2023-03-31,Maharashtra,138.67
+2023-04-01,Maharashtra,155.14
+2023-04-02,Maharashtra,139.53
+2023-04-03,Maharashtra,115.96
+2023-04-04,Maharashtra,146.02
+2023-04-05,Maharashtra,138.66
+2023-04-06,Maharashtra,139.78
+2023-04-07,Maharashtra,147.26
+2023-04-08,Maharashtra,141.12
+2023-04-09,Maharashtra,144.99
+2023-04-10,Maharashtra,122.67
+2023-04-11,Maharashtra,133.52
+2023-04-12,Maharashtra,157.04
+2023-04-13,Maharashtra,142.87
+2023-04-14,Maharashtra,126.38
+2023-04-15,Maharashtra,132.44
+2023-04-16,Maharashtra,133.3
+2023-04-17,Maharashtra,144.3
+2023-04-18,Maharashtra,139.01
+2023-04-19,Maharashtra,136.8
+2023-04-20,Maharashtra,143.48
+2023-04-21,Maharashtra,148.28
+2023-04-22,Maharashtra,140.96
+2023-04-23,Maharashtra,137.86
+2023-04-24,Maharashtra,139.45
+2023-04-25,Maharashtra,147.12
+2023-04-26,Maharashtra,143.7
+2023-04-27,Maharashtra,151.5
+2023-04-28,Maharashtra,132.38
+2023-04-29,Maharashtra,136.18
+2023-04-30,Maharashtra,151.72
+2023-05-01,Maharashtra,136.03
+2023-05-02,Maharashtra,157.94
+2023-05-03,Maharashtra,158.21
+2023-05-04,Maharashtra,158.14
+2023-05-05,Maharashtra,135.46
+2023-05-06,Maharashtra,145.09
+2023-05-07,Maharashtra,139.44
+2023-05-08,Maharashtra,153.66
+2023-05-09,Maharashtra,161.55
+2023-05-10,Maharashtra,153.28
+2023-05-11,Maharashtra,144.69
+2023-05-12,Maharashtra,141.0
+2023-05-13,Maharashtra,151.2
+2023-05-14,Maharashtra,132.53
+2023-05-15,Maharashtra,150.18
+2023-05-16,Maharashtra,135.72
+2023-05-17,Maharashtra,151.13
+2023-05-18,Maharashtra,143.37
+2023-05-19,Maharashtra,141.15
+2023-05-20,Maharashtra,136.24
+2023-05-21,Maharashtra,141.58
+2023-05-22,Maharashtra,150.76
+2023-05-23,Maharashtra,155.69
+2023-05-24,Maharashtra,150.58
+2023-05-25,Maharashtra,159.0
+2023-05-26,Maharashtra,170.81
+2023-05-27,Maharashtra,142.23
+2023-05-28,Maharashtra,143.47
+2023-05-29,Maharashtra,131.19
+2023-05-30,Maharashtra,157.55
+2023-05-31,Maharashtra,158.69
+2023-06-01,Maharashtra,137.08
+2023-06-02,Maharashtra,151.98
+2023-06-03,Maharashtra,158.03
+2023-06-04,Maharashtra,148.18
+2023-06-05,Maharashtra,154.44
+2023-06-06,Maharashtra,147.77
+2023-06-07,Maharashtra,133.91
+2023-06-08,Maharashtra,156.63
+2023-06-09,Maharashtra,159.44
+2023-06-10,Maharashtra,153.59
+2023-06-11,Maharashtra,136.76
+2023-06-12,Maharashtra,138.84
+2023-06-13,Maharashtra,135.11
+2023-06-14,Maharashtra,154.16
+2023-06-15,Maharashtra,159.2
+2023-06-16,Maharashtra,150.82
+2023-06-17,Maharashtra,156.04
+2023-06-18,Maharashtra,138.01
+2023-06-19,Maharashtra,148.2
+2023-06-20,Maharashtra,133.1
+2023-06-21,Maharashtra,139.13
+2023-06-22,Maharashtra,155.69
+2023-06-23,Maharashtra,144.56
+2023-06-24,Maharashtra,159.11
+2023-06-25,Maharashtra,152.45
+2023-06-26,Maharashtra,174.47
+2023-06-27,Maharashtra,148.12
+2023-06-28,Maharashtra,133.17
+2023-06-29,Maharashtra,146.94
+2023-06-30,Maharashtra,137.71
+2023-07-01,Maharashtra,157.17
+2023-07-02,Maharashtra,147.87
+2023-07-03,Maharashtra,146.14
+2023-07-04,Maharashtra,146.32
+2023-07-05,Maharashtra,155.02
+2023-07-06,Maharashtra,143.15
+2023-07-07,Maharashtra,155.5
+2023-07-08,Maharashtra,158.24
+2023-07-09,Maharashtra,144.42
+2023-07-10,Maharashtra,138.63
+2023-07-11,Maharashtra,142.82
+2023-07-12,Maharashtra,155.1
+2023-07-13,Maharashtra,148.98
+2023-07-14,Maharashtra,154.41
+2023-07-15,Maharashtra,165.8
+2023-07-16,Maharashtra,150.53
+2023-07-17,Maharashtra,140.19
+2023-07-18,Maharashtra,158.91
+2023-07-19,Maharashtra,148.9
+2023-07-20,Maharashtra,157.17
+2023-07-21,Maharashtra,159.16
+2023-07-22,Maharashtra,138.96
+2023-07-23,Maharashtra,162.43
+2023-07-24,Maharashtra,157.71
+2023-07-25,Maharashtra,142.68
+2023-07-26,Maharashtra,151.82
+2023-07-27,Maharashtra,151.4
+2023-07-28,Maharashtra,149.12
+2023-07-29,Maharashtra,157.66
+2023-07-30,Maharashtra,163.37
+2023-07-31,Maharashtra,149.12
+2023-08-01,Maharashtra,162.41
+2023-08-02,Maharashtra,159.04
+2023-08-03,Maharashtra,151.54
+2023-08-04,Maharashtra,151.03
+2023-08-05,Maharashtra,137.8
+2023-08-06,Maharashtra,134.37
+2023-08-07,Maharashtra,151.08
+2023-08-08,Maharashtra,140.93
+2023-08-09,Maharashtra,149.15
+2023-08-10,Maharashtra,144.25
+2023-08-11,Maharashtra,131.77
+2023-08-12,Maharashtra,153.28
+2023-08-13,Maharashtra,145.62
+2023-08-14,Maharashtra,150.62
+2023-08-15,Maharashtra,140.94
+2023-08-16,Maharashtra,146.58
+2023-08-17,Maharashtra,165.59
+2023-08-18,Maharashtra,151.32
+2023-08-19,Maharashtra,155.59
+2023-08-20,Maharashtra,137.44
+2023-08-21,Maharashtra,174.09
+2023-08-22,Maharashtra,168.69
+2023-08-23,Maharashtra,163.95
+2023-08-24,Maharashtra,158.65
+2023-08-25,Maharashtra,150.57
+2023-08-26,Maharashtra,154.9
+2023-08-27,Maharashtra,161.01
+2023-08-28,Maharashtra,144.3
+2023-08-29,Maharashtra,146.2
+2023-08-30,Maharashtra,134.0
+2023-08-31,Maharashtra,143.03
+2023-09-01,Maharashtra,167.42
+2023-09-02,Maharashtra,147.52
+2023-09-03,Maharashtra,147.74
+2023-09-04,Maharashtra,154.15
+2023-09-05,Maharashtra,134.9
+2023-09-06,Maharashtra,160.53
+2023-09-07,Maharashtra,163.8
+2023-09-08,Maharashtra,154.96
+2023-09-09,Maharashtra,167.76
+2023-09-10,Maharashtra,138.03
+2023-09-11,Maharashtra,169.79
+2023-09-12,Maharashtra,144.1
+2023-09-13,Maharashtra,138.67
+2023-09-14,Maharashtra,149.15
+2023-09-15,Maharashtra,170.29
+2023-09-16,Maharashtra,151.44
+2023-09-17,Maharashtra,142.36
+2023-09-18,Maharashtra,138.79
+2023-09-19,Maharashtra,150.74
+2023-09-20,Maharashtra,131.9
+2023-09-21,Maharashtra,138.9
+2023-09-22,Maharashtra,167.39
+2023-09-23,Maharashtra,165.25
+2023-09-24,Maharashtra,150.79
+2023-09-25,Maharashtra,147.47
+2023-09-26,Maharashtra,152.76
+2023-09-27,Maharashtra,175.71
+2023-09-28,Maharashtra,156.34
+2023-09-29,Maharashtra,161.44
+2023-09-30,Maharashtra,150.37
+2023-10-01,Maharashtra,153.06
+2023-10-02,Maharashtra,158.98
+2023-10-03,Maharashtra,153.82
+2023-10-04,Maharashtra,133.65
+2023-10-05,Maharashtra,165.48
+2023-10-06,Maharashtra,146.58
+2023-10-07,Maharashtra,173.9
+2023-10-08,Maharashtra,159.71
+2023-10-09,Maharashtra,153.6
+2023-10-10,Maharashtra,157.34
+2023-10-11,Maharashtra,151.92
+2023-10-12,Maharashtra,148.19
+2023-10-13,Maharashtra,155.19
+2023-10-14,Maharashtra,162.02
+2023-10-15,Maharashtra,148.58
+2023-10-16,Maharashtra,147.06
+2023-10-17,Maharashtra,149.78
+2023-10-18,Maharashtra,162.91
+2023-10-19,Maharashtra,167.97
+2023-10-20,Maharashtra,157.12
+2023-10-21,Maharashtra,159.37
+2023-10-22,Maharashtra,147.31
+2023-10-23,Maharashtra,162.43
+2023-10-24,Maharashtra,159.24
+2023-10-25,Maharashtra,146.67
+2023-10-26,Maharashtra,135.95
+2023-10-27,Maharashtra,141.68
+2023-10-28,Maharashtra,147.25
+2023-10-29,Maharashtra,165.61
+2023-10-30,Maharashtra,169.58
+2023-10-31,Maharashtra,149.71
+2023-11-01,Maharashtra,150.08
+2023-11-02,Maharashtra,156.83
+2023-11-03,Maharashtra,154.39
+2023-11-04,Maharashtra,163.63
+2023-11-05,Maharashtra,149.15
+2023-11-06,Maharashtra,163.92
+2023-11-07,Maharashtra,152.09
+2023-11-08,Maharashtra,163.08
+2023-11-09,Maharashtra,151.89
+2023-11-10,Maharashtra,148.52
+2023-11-11,Maharashtra,173.83
+2023-11-12,Maharashtra,165.41
+2023-11-13,Maharashtra,136.9
+2023-11-14,Maharashtra,150.4
+2023-11-15,Maharashtra,166.98
+2023-11-16,Maharashtra,143.01
+2023-11-17,Maharashtra,162.74
+2023-11-18,Maharashtra,161.76
+2023-11-19,Maharashtra,148.15
+2023-11-20,Maharashtra,155.11
+2023-11-21,Maharashtra,134.36
+2023-11-22,Maharashtra,173.02
+2023-11-23,Maharashtra,152.28
+2023-11-24,Maharashtra,163.46
+2023-11-25,Maharashtra,161.61
+2023-11-26,Maharashtra,169.11
+2023-11-27,Maharashtra,151.25
+2023-11-28,Maharashtra,157.68
+2023-11-29,Maharashtra,161.29
+2023-11-30,Maharashtra,164.48
+2023-12-01,Maharashtra,167.35
+2023-12-02,Maharashtra,151.09
+2023-12-03,Maharashtra,149.27
+2023-12-04,Maharashtra,169.57
+2023-12-05,Maharashtra,135.65
+2023-12-06,Maharashtra,171.78
+2023-12-07,Maharashtra,153.11
+2023-12-08,Maharashtra,156.14
+2023-12-09,Maharashtra,149.42
+2023-12-10,Maharashtra,155.82
+2023-12-11,Maharashtra,169.07
+2023-12-12,Maharashtra,164.12
+2023-12-13,Maharashtra,161.39
+2023-12-14,Maharashtra,157.41
+2023-12-15,Maharashtra,142.12
+2023-12-16,Maharashtra,148.19
+2023-12-17,Maharashtra,153.25
+2023-12-18,Maharashtra,161.32
+2023-12-19,Maharashtra,157.49
+2023-12-20,Maharashtra,166.68
+2023-12-21,Maharashtra,161.64
+2023-12-22,Maharashtra,157.5
+2023-12-23,Maharashtra,179.77
+2023-12-24,Maharashtra,161.13
+2023-12-25,Maharashtra,152.8
+2023-12-26,Maharashtra,175.78
+2023-12-27,Maharashtra,169.24
+2023-12-28,Maharashtra,175.45
+2023-12-29,Maharashtra,156.23
+2023-12-30,Maharashtra,167.16
+2023-12-31,Maharashtra,142.93
+2023-01-01,Tamil Nadu,126.65
+2023-01-02,Tamil Nadu,97.63
+2023-01-03,Tamil Nadu,113.66
+2023-01-04,Tamil Nadu,111.39
+2023-01-05,Tamil Nadu,120.54
+2023-01-06,Tamil Nadu,122.5
+2023-01-07,Tamil Nadu,137.9
+2023-01-08,Tamil Nadu,128.7
+2023-01-09,Tamil Nadu,113.48
+2023-01-10,Tamil Nadu,110.32
+2023-01-11,Tamil Nadu,124.28
+2023-01-12,Tamil Nadu,106.21
+2023-01-13,Tamil Nadu,137.79
+2023-01-14,Tamil Nadu,131.32
+2023-01-15,Tamil Nadu,114.89
+2023-01-16,Tamil Nadu,102.5
+2023-01-17,Tamil Nadu,133.23
+2023-01-18,Tamil Nadu,118.6
+2023-01-19,Tamil Nadu,132.18
+2023-01-20,Tamil Nadu,103.91
+2023-01-21,Tamil Nadu,113.92
+2023-01-22,Tamil Nadu,120.02
+2023-01-23,Tamil Nadu,120.49
+2023-01-24,Tamil Nadu,115.58
+2023-01-25,Tamil Nadu,126.36
+2023-01-26,Tamil Nadu,109.51
+2023-01-27,Tamil Nadu,118.82
+2023-01-28,Tamil Nadu,121.5
+2023-01-29,Tamil Nadu,125.49
+2023-01-30,Tamil Nadu,127.52
+2023-01-31,Tamil Nadu,109.21
+2023-02-01,Tamil Nadu,105.17
+2023-02-02,Tamil Nadu,133.35
+2023-02-03,Tamil Nadu,123.95
+2023-02-04,Tamil Nadu,113.2
+2023-02-05,Tamil Nadu,136.25
+2023-02-06,Tamil Nadu,121.95
+2023-02-07,Tamil Nadu,132.64
+2023-02-08,Tamil Nadu,121.58
+2023-02-09,Tamil Nadu,141.56
+2023-02-10,Tamil Nadu,138.56
+2023-02-11,Tamil Nadu,118.58
+2023-02-12,Tamil Nadu,130.84
+2023-02-13,Tamil Nadu,127.63
+2023-02-14,Tamil Nadu,134.92
+2023-02-15,Tamil Nadu,111.64
+2023-02-16,Tamil Nadu,128.2
+2023-02-17,Tamil Nadu,131.98
+2023-02-18,Tamil Nadu,103.86
+2023-02-19,Tamil Nadu,109.67
+2023-02-20,Tamil Nadu,101.17
+2023-02-21,Tamil Nadu,118.92
+2023-02-22,Tamil Nadu,128.84
+2023-02-23,Tamil Nadu,136.75
+2023-02-24,Tamil Nadu,122.52
+2023-02-25,Tamil Nadu,138.12
+2023-02-26,Tamil Nadu,108.09
+2023-02-27,Tamil Nadu,104.91
+2023-02-28,Tamil Nadu,121.44
+2023-03-01,Tamil Nadu,125.89
+2023-03-02,Tamil Nadu,121.78
+2023-03-03,Tamil Nadu,101.49
+2023-03-04,Tamil Nadu,121.33
+2023-03-05,Tamil Nadu,109.23
+2023-03-06,Tamil Nadu,129.03
+2023-03-07,Tamil Nadu,126.05
+2023-03-08,Tamil Nadu,113.04
+2023-03-09,Tamil Nadu,117.35
+2023-03-10,Tamil Nadu,111.96
+2023-03-11,Tamil Nadu,121.98
+2023-03-12,Tamil Nadu,132.21
+2023-03-13,Tamil Nadu,112.86
+2023-03-14,Tamil Nadu,127.81
+2023-03-15,Tamil Nadu,117.52
+2023-03-16,Tamil Nadu,114.95
+2023-03-17,Tamil Nadu,121.86
+2023-03-18,Tamil Nadu,112.64
+2023-03-19,Tamil Nadu,117.51
+2023-03-20,Tamil Nadu,111.12
+2023-03-21,Tamil Nadu,142.8
+2023-03-22,Tamil Nadu,123.56
+2023-03-23,Tamil Nadu,116.27
+2023-03-24,Tamil Nadu,125.46
+2023-03-25,Tamil Nadu,122.25
+2023-03-26,Tamil Nadu,121.22
+2023-03-27,Tamil Nadu,129.62
+2023-03-28,Tamil Nadu,131.11
+2023-03-29,Tamil Nadu,118.29
+2023-03-30,Tamil Nadu,117.89
+2023-03-31,Tamil Nadu,120.95
+2023-04-01,Tamil Nadu,100.74
+2023-04-02,Tamil Nadu,108.66
+2023-04-03,Tamil Nadu,137.54
+2023-04-04,Tamil Nadu,140.37
+2023-04-05,Tamil Nadu,121.49
+2023-04-06,Tamil Nadu,129.8
+2023-04-07,Tamil Nadu,127.2
+2023-04-08,Tamil Nadu,154.93
+2023-04-09,Tamil Nadu,135.39
+2023-04-10,Tamil Nadu,122.97
+2023-04-11,Tamil Nadu,114.75
+2023-04-12,Tamil Nadu,108.3
+2023-04-13,Tamil Nadu,126.45
+2023-04-14,Tamil Nadu,116.91
+2023-04-15,Tamil Nadu,110.3
+2023-04-16,Tamil Nadu,118.12
+2023-04-17,Tamil Nadu,113.82
+2023-04-18,Tamil Nadu,141.56
+2023-04-19,Tamil Nadu,133.56
+2023-04-20,Tamil Nadu,124.72
+2023-04-21,Tamil Nadu,139.66
+2023-04-22,Tamil Nadu,125.68
+2023-04-23,Tamil Nadu,116.35
+2023-04-24,Tamil Nadu,140.25
+2023-04-25,Tamil Nadu,130.46
+2023-04-26,Tamil Nadu,114.76
+2023-04-27,Tamil Nadu,123.28
+2023-04-28,Tamil Nadu,116.48
+2023-04-29,Tamil Nadu,111.47
+2023-04-30,Tamil Nadu,134.61
+2023-05-01,Tamil Nadu,144.5
+2023-05-02,Tamil Nadu,111.47
+2023-05-03,Tamil Nadu,131.15
+2023-05-04,Tamil Nadu,119.06
+2023-05-05,Tamil Nadu,120.75
+2023-05-06,Tamil Nadu,119.76
+2023-05-07,Tamil Nadu,117.1
+2023-05-08,Tamil Nadu,126.28
+2023-05-09,Tamil Nadu,117.54
+2023-05-10,Tamil Nadu,128.6
+2023-05-11,Tamil Nadu,125.45
+2023-05-12,Tamil Nadu,123.62
+2023-05-13,Tamil Nadu,116.99
+2023-05-14,Tamil Nadu,120.35
+2023-05-15,Tamil Nadu,133.73
+2023-05-16,Tamil Nadu,131.24
+2023-05-17,Tamil Nadu,116.51
+2023-05-18,Tamil Nadu,127.33
+2023-05-19,Tamil Nadu,133.91
+2023-05-20,Tamil Nadu,109.76
+2023-05-21,Tamil Nadu,131.94
+2023-05-22,Tamil Nadu,119.93
+2023-05-23,Tamil Nadu,132.32
+2023-05-24,Tamil Nadu,119.04
+2023-05-25,Tamil Nadu,108.68
+2023-05-26,Tamil Nadu,110.5
+2023-05-27,Tamil Nadu,127.31
+2023-05-28,Tamil Nadu,129.49
+2023-05-29,Tamil Nadu,117.9
+2023-05-30,Tamil Nadu,133.38
+2023-05-31,Tamil Nadu,110.44
+2023-06-01,Tamil Nadu,126.45
+2023-06-02,Tamil Nadu,115.05
+2023-06-03,Tamil Nadu,120.7
+2023-06-04,Tamil Nadu,127.75
+2023-06-05,Tamil Nadu,118.72
+2023-06-06,Tamil Nadu,123.54
+2023-06-07,Tamil Nadu,137.5
+2023-06-08,Tamil Nadu,121.72
+2023-06-09,Tamil Nadu,135.91
+2023-06-10,Tamil Nadu,116.31
+2023-06-11,Tamil Nadu,132.96
+2023-06-12,Tamil Nadu,142.13
+2023-06-13,Tamil Nadu,103.05
+2023-06-14,Tamil Nadu,119.85
+2023-06-15,Tamil Nadu,133.65
+2023-06-16,Tamil Nadu,125.9
+2023-06-17,Tamil Nadu,131.7
+2023-06-18,Tamil Nadu,122.0
+2023-06-19,Tamil Nadu,128.96
+2023-06-20,Tamil Nadu,126.6
+2023-06-21,Tamil Nadu,139.89
+2023-06-22,Tamil Nadu,130.81
+2023-06-23,Tamil Nadu,131.69
+2023-06-24,Tamil Nadu,124.25
+2023-06-25,Tamil Nadu,123.55
+2023-06-26,Tamil Nadu,124.16
+2023-06-27,Tamil Nadu,132.48
+2023-06-28,Tamil Nadu,124.38
+2023-06-29,Tamil Nadu,131.55
+2023-06-30,Tamil Nadu,149.46
+2023-07-01,Tamil Nadu,137.47
+2023-07-02,Tamil Nadu,125.55
+2023-07-03,Tamil Nadu,140.88
+2023-07-04,Tamil Nadu,124.84
+2023-07-05,Tamil Nadu,108.6
+2023-07-06,Tamil Nadu,118.95
+2023-07-07,Tamil Nadu,110.38
+2023-07-08,Tamil Nadu,125.63
+2023-07-09,Tamil Nadu,129.38
+2023-07-10,Tamil Nadu,146.02
+2023-07-11,Tamil Nadu,132.58
+2023-07-12,Tamil Nadu,127.17
+2023-07-13,Tamil Nadu,137.71
+2023-07-14,Tamil Nadu,107.36
+2023-07-15,Tamil Nadu,131.88
+2023-07-16,Tamil Nadu,137.29
+2023-07-17,Tamil Nadu,114.85
+2023-07-18,Tamil Nadu,141.13
+2023-07-19,Tamil Nadu,133.13
+2023-07-20,Tamil Nadu,125.65
+2023-07-21,Tamil Nadu,136.18
+2023-07-22,Tamil Nadu,152.62
+2023-07-23,Tamil Nadu,131.78
+2023-07-24,Tamil Nadu,132.5
+2023-07-25,Tamil Nadu,125.48
+2023-07-26,Tamil Nadu,121.63
+2023-07-27,Tamil Nadu,138.49
+2023-07-28,Tamil Nadu,121.68
+2023-07-29,Tamil Nadu,131.01
+2023-07-30,Tamil Nadu,125.57
+2023-07-31,Tamil Nadu,135.2
+2023-08-01,Tamil Nadu,133.8
+2023-08-02,Tamil Nadu,140.89
+2023-08-03,Tamil Nadu,125.47
+2023-08-04,Tamil Nadu,127.93
+2023-08-05,Tamil Nadu,120.89
+2023-08-06,Tamil Nadu,126.29
+2023-08-07,Tamil Nadu,134.56
+2023-08-08,Tamil Nadu,138.41
+2023-08-09,Tamil Nadu,121.68
+2023-08-10,Tamil Nadu,139.65
+2023-08-11,Tamil Nadu,144.57
+2023-08-12,Tamil Nadu,135.2
+2023-08-13,Tamil Nadu,149.89
+2023-08-14,Tamil Nadu,123.44
+2023-08-15,Tamil Nadu,118.78
+2023-08-16,Tamil Nadu,113.5
+2023-08-17,Tamil Nadu,146.3
+2023-08-18,Tamil Nadu,137.94
+2023-08-19,Tamil Nadu,130.89
+2023-08-20,Tamil Nadu,134.3
+2023-08-21,Tamil Nadu,120.3
+2023-08-22,Tamil Nadu,156.07
+2023-08-23,Tamil Nadu,132.96
+2023-08-24,Tamil Nadu,132.82
+2023-08-25,Tamil Nadu,139.04
+2023-08-26,Tamil Nadu,136.64
+2023-08-27,Tamil Nadu,134.13
+2023-08-28,Tamil Nadu,124.04
+2023-08-29,Tamil Nadu,136.71
+2023-08-30,Tamil Nadu,150.87
+2023-08-31,Tamil Nadu,145.56
+2023-09-01,Tamil Nadu,148.1
+2023-09-02,Tamil Nadu,127.11
+2023-09-03,Tamil Nadu,122.38
+2023-09-04,Tamil Nadu,131.07
+2023-09-05,Tamil Nadu,132.94
+2023-09-06,Tamil Nadu,143.38
+2023-09-07,Tamil Nadu,115.57
+2023-09-08,Tamil Nadu,147.84
+2023-09-09,Tamil Nadu,131.02
+2023-09-10,Tamil Nadu,128.39
+2023-09-11,Tamil Nadu,122.59
+2023-09-12,Tamil Nadu,116.22
+2023-09-13,Tamil Nadu,141.05
+2023-09-14,Tamil Nadu,133.61
+2023-09-15,Tamil Nadu,120.03
+2023-09-16,Tamil Nadu,120.04
+2023-09-17,Tamil Nadu,129.69
+2023-09-18,Tamil Nadu,149.79
+2023-09-19,Tamil Nadu,130.56
+2023-09-20,Tamil Nadu,118.18
+2023-09-21,Tamil Nadu,130.81
+2023-09-22,Tamil Nadu,130.59
+2023-09-23,Tamil Nadu,106.4
+2023-09-24,Tamil Nadu,132.88
+2023-09-25,Tamil Nadu,131.17
+2023-09-26,Tamil Nadu,140.5
+2023-09-27,Tamil Nadu,152.08
+2023-09-28,Tamil Nadu,144.91
+2023-09-29,Tamil Nadu,131.01
+2023-09-30,Tamil Nadu,122.69
+2023-10-01,Tamil Nadu,159.55
+2023-10-02,Tamil Nadu,134.46
+2023-10-03,Tamil Nadu,134.06
+2023-10-04,Tamil Nadu,133.74
+2023-10-05,Tamil Nadu,136.01
+2023-10-06,Tamil Nadu,132.64
+2023-10-07,Tamil Nadu,128.41
+2023-10-08,Tamil Nadu,128.73
+2023-10-09,Tamil Nadu,133.92
+2023-10-10,Tamil Nadu,128.87
+2023-10-11,Tamil Nadu,127.23
+2023-10-12,Tamil Nadu,135.48
+2023-10-13,Tamil Nadu,131.92
+2023-10-14,Tamil Nadu,149.57
+2023-10-15,Tamil Nadu,108.07
+2023-10-16,Tamil Nadu,145.55
+2023-10-17,Tamil Nadu,147.15
+2023-10-18,Tamil Nadu,114.01
+2023-10-19,Tamil Nadu,131.37
+2023-10-20,Tamil Nadu,131.14
+2023-10-21,Tamil Nadu,120.84
+2023-10-22,Tamil Nadu,127.19
+2023-10-23,Tamil Nadu,123.92
+2023-10-24,Tamil Nadu,152.6
+2023-10-25,Tamil Nadu,144.49
+2023-10-26,Tamil Nadu,147.9
+2023-10-27,Tamil Nadu,142.46
+2023-10-28,Tamil Nadu,124.01
+2023-10-29,Tamil Nadu,130.11
+2023-10-30,Tamil Nadu,140.3
+2023-10-31,Tamil Nadu,123.24
+2023-11-01,Tamil Nadu,142.65
+2023-11-02,Tamil Nadu,133.17
+2023-11-03,Tamil Nadu,131.88
+2023-11-04,Tamil Nadu,142.79
+2023-11-05,Tamil Nadu,140.18
+2023-11-06,Tamil Nadu,132.18
+2023-11-07,Tamil Nadu,147.44
+2023-11-08,Tamil Nadu,125.09
+2023-11-09,Tamil Nadu,142.11
+2023-11-10,Tamil Nadu,141.94
+2023-11-11,Tamil Nadu,132.97
+2023-11-12,Tamil Nadu,139.38
+2023-11-13,Tamil Nadu,123.66
+2023-11-14,Tamil Nadu,145.47
+2023-11-15,Tamil Nadu,134.44
+2023-11-16,Tamil Nadu,131.11
+2023-11-17,Tamil Nadu,146.88
+2023-11-18,Tamil Nadu,129.41
+2023-11-19,Tamil Nadu,122.42
+2023-11-20,Tamil Nadu,120.99
+2023-11-21,Tamil Nadu,142.67
+2023-11-22,Tamil Nadu,123.86
+2023-11-23,Tamil Nadu,154.27
+2023-11-24,Tamil Nadu,115.96
+2023-11-25,Tamil Nadu,153.8
+2023-11-26,Tamil Nadu,139.0
+2023-11-27,Tamil Nadu,135.98
+2023-11-28,Tamil Nadu,131.55
+2023-11-29,Tamil Nadu,141.05
+2023-11-30,Tamil Nadu,136.73
+2023-12-01,Tamil Nadu,148.2
+2023-12-02,Tamil Nadu,138.36
+2023-12-03,Tamil Nadu,138.78
+2023-12-04,Tamil Nadu,133.69
+2023-12-05,Tamil Nadu,136.81
+2023-12-06,Tamil Nadu,140.52
+2023-12-07,Tamil Nadu,120.39
+2023-12-08,Tamil Nadu,124.07
+2023-12-09,Tamil Nadu,145.04
+2023-12-10,Tamil Nadu,139.37
+2023-12-11,Tamil Nadu,135.87
+2023-12-12,Tamil Nadu,137.95
+2023-12-13,Tamil Nadu,141.3
+2023-12-14,Tamil Nadu,132.48
+2023-12-15,Tamil Nadu,130.15
+2023-12-16,Tamil Nadu,139.95
+2023-12-17,Tamil Nadu,128.26
+2023-12-18,Tamil Nadu,142.18
+2023-12-19,Tamil Nadu,121.13
+2023-12-20,Tamil Nadu,148.5
+2023-12-21,Tamil Nadu,142.99
+2023-12-22,Tamil Nadu,140.88
+2023-12-23,Tamil Nadu,148.2
+2023-12-24,Tamil Nadu,155.08
+2023-12-25,Tamil Nadu,148.63
+2023-12-26,Tamil Nadu,120.13
+2023-12-27,Tamil Nadu,125.8
+2023-12-28,Tamil Nadu,132.4
+2023-12-29,Tamil Nadu,138.96
+2023-12-30,Tamil Nadu,143.93
+2023-12-31,Tamil Nadu,131.55
+2023-01-01,Uttar Pradesh,93.94
+2023-01-02,Uttar Pradesh,114.15
+2023-01-03,Uttar Pradesh,93.15
+2023-01-04,Uttar Pradesh,100.46
+2023-01-05,Uttar Pradesh,121.91
+2023-01-06,Uttar Pradesh,99.72
+2023-01-07,Uttar Pradesh,114.35
+2023-01-08,Uttar Pradesh,91.13
+2023-01-09,Uttar Pradesh,129.53
+2023-01-10,Uttar Pradesh,105.73
+2023-01-11,Uttar Pradesh,109.78
+2023-01-12,Uttar Pradesh,110.67
+2023-01-13,Uttar Pradesh,115.01
+2023-01-14,Uttar Pradesh,93.8
+2023-01-15,Uttar Pradesh,109.0
+2023-01-16,Uttar Pradesh,102.52
+2023-01-17,Uttar Pradesh,92.26
+2023-01-18,Uttar Pradesh,119.09
+2023-01-19,Uttar Pradesh,105.75
+2023-01-20,Uttar Pradesh,111.75
+2023-01-21,Uttar Pradesh,111.18
+2023-01-22,Uttar Pradesh,106.09
+2023-01-23,Uttar Pradesh,129.24
+2023-01-24,Uttar Pradesh,109.07
+2023-01-25,Uttar Pradesh,94.02
+2023-01-26,Uttar Pradesh,105.65
+2023-01-27,Uttar Pradesh,114.71
+2023-01-28,Uttar Pradesh,115.09
+2023-01-29,Uttar Pradesh,98.94
+2023-01-30,Uttar Pradesh,119.17
+2023-01-31,Uttar Pradesh,92.3
+2023-02-01,Uttar Pradesh,121.42
+2023-02-02,Uttar Pradesh,96.84
+2023-02-03,Uttar Pradesh,107.83
+2023-02-04,Uttar Pradesh,120.79
+2023-02-05,Uttar Pradesh,111.4
+2023-02-06,Uttar Pradesh,118.42
+2023-02-07,Uttar Pradesh,116.5
+2023-02-08,Uttar Pradesh,123.23
+2023-02-09,Uttar Pradesh,121.04
+2023-02-10,Uttar Pradesh,105.94
+2023-02-11,Uttar Pradesh,116.86
+2023-02-12,Uttar Pradesh,95.32
+2023-02-13,Uttar Pradesh,110.06
+2023-02-14,Uttar Pradesh,118.88
+2023-02-15,Uttar Pradesh,112.09
+2023-02-16,Uttar Pradesh,115.27
+2023-02-17,Uttar Pradesh,108.73
+2023-02-18,Uttar Pradesh,122.21
+2023-02-19,Uttar Pradesh,110.17
+2023-02-20,Uttar Pradesh,106.37
+2023-02-21,Uttar Pradesh,119.95
+2023-02-22,Uttar Pradesh,97.09
+2023-02-23,Uttar Pradesh,116.2
+2023-02-24,Uttar Pradesh,100.82
+2023-02-25,Uttar Pradesh,124.08
+2023-02-26,Uttar Pradesh,108.75
+2023-02-27,Uttar Pradesh,112.76
+2023-02-28,Uttar Pradesh,115.59
+2023-03-01,Uttar Pradesh,92.22
+2023-03-02,Uttar Pradesh,105.07
+2023-03-03,Uttar Pradesh,122.07
+2023-03-04,Uttar Pradesh,120.36
+2023-03-05,Uttar Pradesh,114.57
+2023-03-06,Uttar Pradesh,98.3
+2023-03-07,Uttar Pradesh,117.71
+2023-03-08,Uttar Pradesh,119.04
+2023-03-09,Uttar Pradesh,112.43
+2023-03-10,Uttar Pradesh,124.25
+2023-03-11,Uttar Pradesh,105.24
+2023-03-12,Uttar Pradesh,107.03
+2023-03-13,Uttar Pradesh,87.33
+2023-03-14,Uttar Pradesh,121.43
+2023-03-15,Uttar Pradesh,115.43
+2023-03-16,Uttar Pradesh,95.53
+2023-03-17,Uttar Pradesh,94.81
+2023-03-18,Uttar Pradesh,103.73
+2023-03-19,Uttar Pradesh,120.45
+2023-03-20,Uttar Pradesh,109.56
+2023-03-21,Uttar Pradesh,104.57
+2023-03-22,Uttar Pradesh,102.61
+2023-03-23,Uttar Pradesh,102.22
+2023-03-24,Uttar Pradesh,93.45
+2023-03-25,Uttar Pradesh,100.77
+2023-03-26,Uttar Pradesh,102.19
+2023-03-27,Uttar Pradesh,119.78
+2023-03-28,Uttar Pradesh,111.35
+2023-03-29,Uttar Pradesh,104.8
+2023-03-30,Uttar Pradesh,136.21
+2023-03-31,Uttar Pradesh,106.53
+2023-04-01,Uttar Pradesh,124.9
+2023-04-02,Uttar Pradesh,129.49
+2023-04-03,Uttar Pradesh,97.64
+2023-04-04,Uttar Pradesh,114.13
+2023-04-05,Uttar Pradesh,108.27
+2023-04-06,Uttar Pradesh,107.51
+2023-04-07,Uttar Pradesh,119.11
+2023-04-08,Uttar Pradesh,107.38
+2023-04-09,Uttar Pradesh,108.7
+2023-04-10,Uttar Pradesh,112.04
+2023-04-11,Uttar Pradesh,110.04
+2023-04-12,Uttar Pradesh,102.09
+2023-04-13,Uttar Pradesh,121.84
+2023-04-14,Uttar Pradesh,124.42
+2023-04-15,Uttar Pradesh,117.43
+2023-04-16,Uttar Pradesh,110.28
+2023-04-17,Uttar Pradesh,107.05
+2023-04-18,Uttar Pradesh,107.12
+2023-04-19,Uttar Pradesh,137.79
+2023-04-20,Uttar Pradesh,123.65
+2023-04-21,Uttar Pradesh,105.92
+2023-04-22,Uttar Pradesh,116.03
+2023-04-23,Uttar Pradesh,110.81
+2023-04-24,Uttar Pradesh,120.33
+2023-04-25,Uttar Pradesh,119.98
+2023-04-26,Uttar Pradesh,125.43
+2023-04-27,Uttar Pradesh,106.15
+2023-04-28,Uttar Pradesh,115.76
+2023-04-29,Uttar Pradesh,97.28
+2023-04-30,Uttar Pradesh,102.24
+2023-05-01,Uttar Pradesh,123.71
+2023-05-02,Uttar Pradesh,105.42
+2023-05-03,Uttar Pradesh,106.57
+2023-05-04,Uttar Pradesh,114.96
+2023-05-05,Uttar Pradesh,122.04
+2023-05-06,Uttar Pradesh,104.54
+2023-05-07,Uttar Pradesh,80.39
+2023-05-08,Uttar Pradesh,106.56
+2023-05-09,Uttar Pradesh,127.37
+2023-05-10,Uttar Pradesh,118.8
+2023-05-11,Uttar Pradesh,128.66
+2023-05-12,Uttar Pradesh,104.16
+2023-05-13,Uttar Pradesh,99.14
+2023-05-14,Uttar Pradesh,120.21
+2023-05-15,Uttar Pradesh,118.04
+2023-05-16,Uttar Pradesh,118.75
+2023-05-17,Uttar Pradesh,125.08
+2023-05-18,Uttar Pradesh,120.02
+2023-05-19,Uttar Pradesh,119.92
+2023-05-20,Uttar Pradesh,123.07
+2023-05-21,Uttar Pradesh,121.0
+2023-05-22,Uttar Pradesh,124.6
+2023-05-23,Uttar Pradesh,126.17
+2023-05-24,Uttar Pradesh,131.45
+2023-05-25,Uttar Pradesh,109.7
+2023-05-26,Uttar Pradesh,121.05
+2023-05-27,Uttar Pradesh,112.6
+2023-05-28,Uttar Pradesh,108.02
+2023-05-29,Uttar Pradesh,109.52
+2023-05-30,Uttar Pradesh,121.42
+2023-05-31,Uttar Pradesh,120.7
+2023-06-01,Uttar Pradesh,120.58
+2023-06-02,Uttar Pradesh,114.37
+2023-06-03,Uttar Pradesh,116.72
+2023-06-04,Uttar Pradesh,124.92
+2023-06-05,Uttar Pradesh,101.9
+2023-06-06,Uttar Pradesh,117.1
+2023-06-07,Uttar Pradesh,117.81
+2023-06-08,Uttar Pradesh,124.49
+2023-06-09,Uttar Pradesh,103.51
+2023-06-10,Uttar Pradesh,132.02
+2023-06-11,Uttar Pradesh,119.26
+2023-06-12,Uttar Pradesh,119.85
+2023-06-13,Uttar Pradesh,113.22
+2023-06-14,Uttar Pradesh,122.67
+2023-06-15,Uttar Pradesh,117.83
+2023-06-16,Uttar Pradesh,129.49
+2023-06-17,Uttar Pradesh,103.04
+2023-06-18,Uttar Pradesh,119.27
+2023-06-19,Uttar Pradesh,121.65
+2023-06-20,Uttar Pradesh,115.76
+2023-06-21,Uttar Pradesh,113.63
+2023-06-22,Uttar Pradesh,114.1
+2023-06-23,Uttar Pradesh,119.53
+2023-06-24,Uttar Pradesh,99.74
+2023-06-25,Uttar Pradesh,127.55
+2023-06-26,Uttar Pradesh,113.15
+2023-06-27,Uttar Pradesh,119.28
+2023-06-28,Uttar Pradesh,121.73
+2023-06-29,Uttar Pradesh,112.86
+2023-06-30,Uttar Pradesh,116.86
+2023-07-01,Uttar Pradesh,97.87
+2023-07-02,Uttar Pradesh,125.6
+2023-07-03,Uttar Pradesh,129.14
+2023-07-04,Uttar Pradesh,101.38
+2023-07-05,Uttar Pradesh,114.38
+2023-07-06,Uttar Pradesh,106.2
+2023-07-07,Uttar Pradesh,116.78
+2023-07-08,Uttar Pradesh,125.1
+2023-07-09,Uttar Pradesh,128.54
+2023-07-10,Uttar Pradesh,129.94
+2023-07-11,Uttar Pradesh,131.88
+2023-07-12,Uttar Pradesh,116.61
+2023-07-13,Uttar Pradesh,107.41
+2023-07-14,Uttar Pradesh,117.79
+2023-07-15,Uttar Pradesh,125.33
+2023-07-16,Uttar Pradesh,106.78
+2023-07-17,Uttar Pradesh,135.71
+2023-07-18,Uttar Pradesh,128.14
+2023-07-19,Uttar Pradesh,117.15
+2023-07-20,Uttar Pradesh,112.16
+2023-07-21,Uttar Pradesh,112.63
+2023-07-22,Uttar Pradesh,120.12
+2023-07-23,Uttar Pradesh,117.14
+2023-07-24,Uttar Pradesh,128.99
+2023-07-25,Uttar Pradesh,116.11
+2023-07-26,Uttar Pradesh,124.65
+2023-07-27,Uttar Pradesh,119.36
+2023-07-28,Uttar Pradesh,122.41
+2023-07-29,Uttar Pradesh,117.46
+2023-07-30,Uttar Pradesh,126.9
+2023-07-31,Uttar Pradesh,127.1
+2023-08-01,Uttar Pradesh,124.53
+2023-08-02,Uttar Pradesh,126.06
+2023-08-03,Uttar Pradesh,110.59
+2023-08-04,Uttar Pradesh,123.33
+2023-08-05,Uttar Pradesh,132.64
+2023-08-06,Uttar Pradesh,125.12
+2023-08-07,Uttar Pradesh,109.95
+2023-08-08,Uttar Pradesh,119.82
+2023-08-09,Uttar Pradesh,124.12
+2023-08-10,Uttar Pradesh,112.85
+2023-08-11,Uttar Pradesh,106.89
+2023-08-12,Uttar Pradesh,117.37
+2023-08-13,Uttar Pradesh,113.18
+2023-08-14,Uttar Pradesh,120.5
+2023-08-15,Uttar Pradesh,104.78
+2023-08-16,Uttar Pradesh,126.4
+2023-08-17,Uttar Pradesh,114.46
+2023-08-18,Uttar Pradesh,130.82
+2023-08-19,Uttar Pradesh,118.15
+2023-08-20,Uttar Pradesh,120.72
+2023-08-21,Uttar Pradesh,119.3
+2023-08-22,Uttar Pradesh,114.2
+2023-08-23,Uttar Pradesh,145.86
+2023-08-24,Uttar Pradesh,116.23
+2023-08-25,Uttar Pradesh,131.48
+2023-08-26,Uttar Pradesh,110.37
+2023-08-27,Uttar Pradesh,125.08
+2023-08-28,Uttar Pradesh,126.2
+2023-08-29,Uttar Pradesh,121.22
+2023-08-30,Uttar Pradesh,115.81
+2023-08-31,Uttar Pradesh,118.94
+2023-09-01,Uttar Pradesh,117.6
+2023-09-02,Uttar Pradesh,145.71
+2023-09-03,Uttar Pradesh,121.52
+2023-09-04,Uttar Pradesh,127.05
+2023-09-05,Uttar Pradesh,139.67
+2023-09-06,Uttar Pradesh,113.14
+2023-09-07,Uttar Pradesh,122.34
+2023-09-08,Uttar Pradesh,119.32
+2023-09-09,Uttar Pradesh,121.21
+2023-09-10,Uttar Pradesh,120.34
+2023-09-11,Uttar Pradesh,114.86
+2023-09-12,Uttar Pradesh,124.19
+2023-09-13,Uttar Pradesh,111.66
+2023-09-14,Uttar Pradesh,132.23
+2023-09-15,Uttar Pradesh,128.63
+2023-09-16,Uttar Pradesh,117.52
+2023-09-17,Uttar Pradesh,118.06
+2023-09-18,Uttar Pradesh,125.32
+2023-09-19,Uttar Pradesh,114.64
+2023-09-20,Uttar Pradesh,140.8
+2023-09-21,Uttar Pradesh,126.31
+2023-09-22,Uttar Pradesh,126.72
+2023-09-23,Uttar Pradesh,129.65
+2023-09-24,Uttar Pradesh,117.1
+2023-09-25,Uttar Pradesh,133.84
+2023-09-26,Uttar Pradesh,124.15
+2023-09-27,Uttar Pradesh,132.56
+2023-09-28,Uttar Pradesh,121.14
+2023-09-29,Uttar Pradesh,136.34
+2023-09-30,Uttar Pradesh,127.24
+2023-10-01,Uttar Pradesh,145.1
+2023-10-02,Uttar Pradesh,119.64
+2023-10-03,Uttar Pradesh,125.44
+2023-10-04,Uttar Pradesh,113.13
+2023-10-05,Uttar Pradesh,118.21
+2023-10-06,Uttar Pradesh,129.74
+2023-10-07,Uttar Pradesh,134.9
+2023-10-08,Uttar Pradesh,153.31
+2023-10-09,Uttar Pradesh,122.75
+2023-10-10,Uttar Pradesh,114.44
+2023-10-11,Uttar Pradesh,131.36
+2023-10-12,Uttar Pradesh,112.61
+2023-10-13,Uttar Pradesh,129.58
+2023-10-14,Uttar Pradesh,118.97
+2023-10-15,Uttar Pradesh,126.17
+2023-10-16,Uttar Pradesh,135.01
+2023-10-17,Uttar Pradesh,123.05
+2023-10-18,Uttar Pradesh,133.54
+2023-10-19,Uttar Pradesh,133.0
+2023-10-20,Uttar Pradesh,105.68
+2023-10-21,Uttar Pradesh,115.36
+2023-10-22,Uttar Pradesh,108.82
+2023-10-23,Uttar Pradesh,144.51
+2023-10-24,Uttar Pradesh,123.49
+2023-10-25,Uttar Pradesh,142.41
+2023-10-26,Uttar Pradesh,108.32
+2023-10-27,Uttar Pradesh,118.98
+2023-10-28,Uttar Pradesh,132.77
+2023-10-29,Uttar Pradesh,126.61
+2023-10-30,Uttar Pradesh,130.2
+2023-10-31,Uttar Pradesh,112.39
+2023-11-01,Uttar Pradesh,138.75
+2023-11-02,Uttar Pradesh,132.81
+2023-11-03,Uttar Pradesh,129.11
+2023-11-04,Uttar Pradesh,118.29
+2023-11-05,Uttar Pradesh,128.44
+2023-11-06,Uttar Pradesh,122.34
+2023-11-07,Uttar Pradesh,108.81
+2023-11-08,Uttar Pradesh,124.86
+2023-11-09,Uttar Pradesh,123.86
+2023-11-10,Uttar Pradesh,136.1
+2023-11-11,Uttar Pradesh,103.19
+2023-11-12,Uttar Pradesh,127.94
+2023-11-13,Uttar Pradesh,114.09
+2023-11-14,Uttar Pradesh,128.89
+2023-11-15,Uttar Pradesh,129.5
+2023-11-16,Uttar Pradesh,124.94
+2023-11-17,Uttar Pradesh,133.94
+2023-11-18,Uttar Pradesh,113.46
+2023-11-19,Uttar Pradesh,137.05
+2023-11-20,Uttar Pradesh,118.95
+2023-11-21,Uttar Pradesh,110.52
+2023-11-22,Uttar Pradesh,123.41
+2023-11-23,Uttar Pradesh,105.24
+2023-11-24,Uttar Pradesh,128.79
+2023-11-25,Uttar Pradesh,123.71
+2023-11-26,Uttar Pradesh,138.69
+2023-11-27,Uttar Pradesh,132.9
+2023-11-28,Uttar Pradesh,112.55
+2023-11-29,Uttar Pradesh,118.14
+2023-11-30,Uttar Pradesh,131.78
+2023-12-01,Uttar Pradesh,135.1
+2023-12-02,Uttar Pradesh,138.91
+2023-12-03,Uttar Pradesh,138.89
+2023-12-04,Uttar Pradesh,125.9
+2023-12-05,Uttar Pradesh,130.48
+2023-12-06,Uttar Pradesh,139.89
+2023-12-07,Uttar Pradesh,123.93
+2023-12-08,Uttar Pradesh,130.81
+2023-12-09,Uttar Pradesh,123.8
+2023-12-10,Uttar Pradesh,121.62
+2023-12-11,Uttar Pradesh,127.66
+2023-12-12,Uttar Pradesh,120.36
+2023-12-13,Uttar Pradesh,125.98
+2023-12-14,Uttar Pradesh,117.0
+2023-12-15,Uttar Pradesh,125.5
+2023-12-16,Uttar Pradesh,131.94
+2023-12-17,Uttar Pradesh,121.62
+2023-12-18,Uttar Pradesh,127.66
+2023-12-19,Uttar Pradesh,129.01
+2023-12-20,Uttar Pradesh,132.2
+2023-12-21,Uttar Pradesh,126.39
+2023-12-22,Uttar Pradesh,138.64
+2023-12-23,Uttar Pradesh,106.83
+2023-12-24,Uttar Pradesh,157.27
+2023-12-25,Uttar Pradesh,119.24
+2023-12-26,Uttar Pradesh,132.04
+2023-12-27,Uttar Pradesh,118.68
+2023-12-28,Uttar Pradesh,134.56
+2023-12-29,Uttar Pradesh,130.94
+2023-12-30,Uttar Pradesh,121.72
+2023-12-31,Uttar Pradesh,139.01
+2023-01-01,Karnataka,116.08
+2023-01-02,Karnataka,126.47
+2023-01-03,Karnataka,122.78
+2023-01-04,Karnataka,119.38
+2023-01-05,Karnataka,121.58
+2023-01-06,Karnataka,142.02
+2023-01-07,Karnataka,117.47
+2023-01-08,Karnataka,120.11
+2023-01-09,Karnataka,128.66
+2023-01-10,Karnataka,129.26
+2023-01-11,Karnataka,130.13
+2023-01-12,Karnataka,124.71
+2023-01-13,Karnataka,106.94
+2023-01-14,Karnataka,134.76
+2023-01-15,Karnataka,107.02
+2023-01-16,Karnataka,121.57
+2023-01-17,Karnataka,111.05
+2023-01-18,Karnataka,118.01
+2023-01-19,Karnataka,121.99
+2023-01-20,Karnataka,121.97
+2023-01-21,Karnataka,123.03
+2023-01-22,Karnataka,135.01
+2023-01-23,Karnataka,123.46
+2023-01-24,Karnataka,116.54
+2023-01-25,Karnataka,128.67
+2023-01-26,Karnataka,130.98
+2023-01-27,Karnataka,106.87
+2023-01-28,Karnataka,125.17
+2023-01-29,Karnataka,126.27
+2023-01-30,Karnataka,116.33
+2023-01-31,Karnataka,133.12
+2023-02-01,Karnataka,117.92
+2023-02-02,Karnataka,120.73
+2023-02-03,Karnataka,117.8
+2023-02-04,Karnataka,119.74
+2023-02-05,Karnataka,108.68
+2023-02-06,Karnataka,105.29
+2023-02-07,Karnataka,135.69
+2023-02-08,Karnataka,111.33
+2023-02-09,Karnataka,109.94
+2023-02-10,Karnataka,98.38
+2023-02-11,Karnataka,113.58
+2023-02-12,Karnataka,106.79
+2023-02-13,Karnataka,136.5
+2023-02-14,Karnataka,130.23
+2023-02-15,Karnataka,113.31
+2023-02-16,Karnataka,142.77
+2023-02-17,Karnataka,130.12
+2023-02-18,Karnataka,117.1
+2023-02-19,Karnataka,95.41
+2023-02-20,Karnataka,143.37
+2023-02-21,Karnataka,106.62
+2023-02-22,Karnataka,104.12
+2023-02-23,Karnataka,130.85
+2023-02-24,Karnataka,145.08
+2023-02-25,Karnataka,134.58
+2023-02-26,Karnataka,126.43
+2023-02-27,Karnataka,126.79
+2023-02-28,Karnataka,129.44
+2023-03-01,Karnataka,128.55
+2023-03-02,Karnataka,123.82
+2023-03-03,Karnataka,122.11
+2023-03-04,Karnataka,120.5
+2023-03-05,Karnataka,113.64
+2023-03-06,Karnataka,118.42
+2023-03-07,Karnataka,104.36
+2023-03-08,Karnataka,120.36
+2023-03-09,Karnataka,111.51
+2023-03-10,Karnataka,110.42
+2023-03-11,Karnataka,123.31
+2023-03-12,Karnataka,135.48
+2023-03-13,Karnataka,130.8
+2023-03-14,Karnataka,105.97
+2023-03-15,Karnataka,111.83
+2023-03-16,Karnataka,131.19
+2023-03-17,Karnataka,112.01
+2023-03-18,Karnataka,119.64
+2023-03-19,Karnataka,127.45
+2023-03-20,Karnataka,112.32
+2023-03-21,Karnataka,123.11
+2023-03-22,Karnataka,108.77
+2023-03-23,Karnataka,116.15
+2023-03-24,Karnataka,125.42
+2023-03-25,Karnataka,106.35
+2023-03-26,Karnataka,126.74
+2023-03-27,Karnataka,122.19
+2023-03-28,Karnataka,127.97
+2023-03-29,Karnataka,124.73
+2023-03-30,Karnataka,136.19
+2023-03-31,Karnataka,123.86
+2023-04-01,Karnataka,118.37
+2023-04-02,Karnataka,123.94
+2023-04-03,Karnataka,128.2
+2023-04-04,Karnataka,123.31
+2023-04-05,Karnataka,123.29
+2023-04-06,Karnataka,115.91
+2023-04-07,Karnataka,116.36
+2023-04-08,Karnataka,109.02
+2023-04-09,Karnataka,140.6
+2023-04-10,Karnataka,110.72
+2023-04-11,Karnataka,116.28
+2023-04-12,Karnataka,116.08
+2023-04-13,Karnataka,132.27
+2023-04-14,Karnataka,120.42
+2023-04-15,Karnataka,135.91
+2023-04-16,Karnataka,116.75
+2023-04-17,Karnataka,126.33
+2023-04-18,Karnataka,115.24
+2023-04-19,Karnataka,145.1
+2023-04-20,Karnataka,111.83
+2023-04-21,Karnataka,126.86
+2023-04-22,Karnataka,130.15
+2023-04-23,Karnataka,128.01
+2023-04-24,Karnataka,122.07
+2023-04-25,Karnataka,122.68
+2023-04-26,Karnataka,124.47
+2023-04-27,Karnataka,122.62
+2023-04-28,Karnataka,133.78
+2023-04-29,Karnataka,146.3
+2023-04-30,Karnataka,118.68
+2023-05-01,Karnataka,110.61
+2023-05-02,Karnataka,123.48
+2023-05-03,Karnataka,150.22
+2023-05-04,Karnataka,116.44
+2023-05-05,Karnataka,140.92
+2023-05-06,Karnataka,141.36
+2023-05-07,Karnataka,119.1
+2023-05-08,Karnataka,130.38
+2023-05-09,Karnataka,141.03
+2023-05-10,Karnataka,121.01
+2023-05-11,Karnataka,122.82
+2023-05-12,Karnataka,119.1
+2023-05-13,Karnataka,114.82
+2023-05-14,Karnataka,118.53
+2023-05-15,Karnataka,112.84
+2023-05-16,Karnataka,125.47
+2023-05-17,Karnataka,117.49
+2023-05-18,Karnataka,127.58
+2023-05-19,Karnataka,109.74
+2023-05-20,Karnataka,128.66
+2023-05-21,Karnataka,133.74
+2023-05-22,Karnataka,105.52
+2023-05-23,Karnataka,129.26
+2023-05-24,Karnataka,137.85
+2023-05-25,Karnataka,113.53
+2023-05-26,Karnataka,142.41
+2023-05-27,Karnataka,129.93
+2023-05-28,Karnataka,118.74
+2023-05-29,Karnataka,125.29
+2023-05-30,Karnataka,131.49
+2023-05-31,Karnataka,126.72
+2023-06-01,Karnataka,131.4
+2023-06-02,Karnataka,116.86
+2023-06-03,Karnataka,127.82
+2023-06-04,Karnataka,112.04
+2023-06-05,Karnataka,125.12
+2023-06-06,Karnataka,117.25
+2023-06-07,Karnataka,118.99
+2023-06-08,Karnataka,138.76
+2023-06-09,Karnataka,137.36
+2023-06-10,Karnataka,132.6
+2023-06-11,Karnataka,115.64
+2023-06-12,Karnataka,123.45
+2023-06-13,Karnataka,138.8
+2023-06-14,Karnataka,128.14
+2023-06-15,Karnataka,149.97
+2023-06-16,Karnataka,130.77
+2023-06-17,Karnataka,128.81
+2023-06-18,Karnataka,123.85
+2023-06-19,Karnataka,128.34
+2023-06-20,Karnataka,125.53
+2023-06-21,Karnataka,134.19
+2023-06-22,Karnataka,136.73
+2023-06-23,Karnataka,119.36
+2023-06-24,Karnataka,113.96
+2023-06-25,Karnataka,108.97
+2023-06-26,Karnataka,132.47
+2023-06-27,Karnataka,116.41
+2023-06-28,Karnataka,105.97
+2023-06-29,Karnataka,131.44
+2023-06-30,Karnataka,152.54
+2023-07-01,Karnataka,127.6
+2023-07-02,Karnataka,136.1
+2023-07-03,Karnataka,128.59
+2023-07-04,Karnataka,126.84
+2023-07-05,Karnataka,137.07
+2023-07-06,Karnataka,125.03
+2023-07-07,Karnataka,130.66
+2023-07-08,Karnataka,131.26
+2023-07-09,Karnataka,121.42
+2023-07-10,Karnataka,138.07
+2023-07-11,Karnataka,126.46
+2023-07-12,Karnataka,120.71
+2023-07-13,Karnataka,133.68
+2023-07-14,Karnataka,119.39
+2023-07-15,Karnataka,128.71
+2023-07-16,Karnataka,128.39
+2023-07-17,Karnataka,139.4
+2023-07-18,Karnataka,133.34
+2023-07-19,Karnataka,128.4
+2023-07-20,Karnataka,136.88
+2023-07-21,Karnataka,142.66
+2023-07-22,Karnataka,134.39
+2023-07-23,Karnataka,128.97
+2023-07-24,Karnataka,115.81
+2023-07-25,Karnataka,118.33
+2023-07-26,Karnataka,125.98
+2023-07-27,Karnataka,122.99
+2023-07-28,Karnataka,127.27
+2023-07-29,Karnataka,129.76
+2023-07-30,Karnataka,134.55
+2023-07-31,Karnataka,128.6
+2023-08-01,Karnataka,134.23
+2023-08-02,Karnataka,130.06
+2023-08-03,Karnataka,109.72
+2023-08-04,Karnataka,120.13
+2023-08-05,Karnataka,128.14
+2023-08-06,Karnataka,117.54
+2023-08-07,Karnataka,135.69
+2023-08-08,Karnataka,145.06
+2023-08-09,Karnataka,141.99
+2023-08-10,Karnataka,127.72
+2023-08-11,Karnataka,144.82
+2023-08-12,Karnataka,131.45
+2023-08-13,Karnataka,126.65
+2023-08-14,Karnataka,123.94
+2023-08-15,Karnataka,127.11
+2023-08-16,Karnataka,126.31
+2023-08-17,Karnataka,131.95
+2023-08-18,Karnataka,131.9
+2023-08-19,Karnataka,130.38
+2023-08-20,Karnataka,134.78
+2023-08-21,Karnataka,142.37
+2023-08-22,Karnataka,140.01
+2023-08-23,Karnataka,115.72
+2023-08-24,Karnataka,105.09
+2023-08-25,Karnataka,140.03
+2023-08-26,Karnataka,117.07
+2023-08-27,Karnataka,128.54
+2023-08-28,Karnataka,119.15
+2023-08-29,Karnataka,112.88
+2023-08-30,Karnataka,136.37
+2023-08-31,Karnataka,138.6
+2023-09-01,Karnataka,125.3
+2023-09-02,Karnataka,105.21
+2023-09-03,Karnataka,125.71
+2023-09-04,Karnataka,135.15
+2023-09-05,Karnataka,116.5
+2023-09-06,Karnataka,133.17
+2023-09-07,Karnataka,131.24
+2023-09-08,Karnataka,137.24
+2023-09-09,Karnataka,132.7
+2023-09-10,Karnataka,121.83
+2023-09-11,Karnataka,143.58
+2023-09-12,Karnataka,130.09
+2023-09-13,Karnataka,131.45
+2023-09-14,Karnataka,122.45
+2023-09-15,Karnataka,127.4
+2023-09-16,Karnataka,123.04
+2023-09-17,Karnataka,130.22
+2023-09-18,Karnataka,149.12
+2023-09-19,Karnataka,118.34
+2023-09-20,Karnataka,115.97
+2023-09-21,Karnataka,146.88
+2023-09-22,Karnataka,130.13
+2023-09-23,Karnataka,125.58
+2023-09-24,Karnataka,142.73
+2023-09-25,Karnataka,126.33
+2023-09-26,Karnataka,150.7
+2023-09-27,Karnataka,139.27
+2023-09-28,Karnataka,127.67
+2023-09-29,Karnataka,154.18
+2023-09-30,Karnataka,126.6
+2023-10-01,Karnataka,140.14
+2023-10-02,Karnataka,135.76
+2023-10-03,Karnataka,145.84
+2023-10-04,Karnataka,148.49
+2023-10-05,Karnataka,133.25
+2023-10-06,Karnataka,125.46
+2023-10-07,Karnataka,137.64
+2023-10-08,Karnataka,126.32
+2023-10-09,Karnataka,153.29
+2023-10-10,Karnataka,134.57
+2023-10-11,Karnataka,129.61
+2023-10-12,Karnataka,135.17
+2023-10-13,Karnataka,119.9
+2023-10-14,Karnataka,123.71
+2023-10-15,Karnataka,145.49
+2023-10-16,Karnataka,126.97
+2023-10-17,Karnataka,123.12
+2023-10-18,Karnataka,139.02
+2023-10-19,Karnataka,145.56
+2023-10-20,Karnataka,140.95
+2023-10-21,Karnataka,143.77
+2023-10-22,Karnataka,126.3
+2023-10-23,Karnataka,119.71
+2023-10-24,Karnataka,148.99
+2023-10-25,Karnataka,130.81
+2023-10-26,Karnataka,131.58
+2023-10-27,Karnataka,147.43
+2023-10-28,Karnataka,139.76
+2023-10-29,Karnataka,138.81
+2023-10-30,Karnataka,155.96
+2023-10-31,Karnataka,127.93
+2023-11-01,Karnataka,143.7
+2023-11-02,Karnataka,135.04
+2023-11-03,Karnataka,137.21
+2023-11-04,Karnataka,149.87
+2023-11-05,Karnataka,139.72
+2023-11-06,Karnataka,140.08
+2023-11-07,Karnataka,145.47
+2023-11-08,Karnataka,131.15
+2023-11-09,Karnataka,126.47
+2023-11-10,Karnataka,124.46
+2023-11-11,Karnataka,115.3
+2023-11-12,Karnataka,155.58
+2023-11-13,Karnataka,124.05
+2023-11-14,Karnataka,132.92
+2023-11-15,Karnataka,132.42
+2023-11-16,Karnataka,138.32
+2023-11-17,Karnataka,143.45
+2023-11-18,Karnataka,143.96
+2023-11-19,Karnataka,129.58
+2023-11-20,Karnataka,133.79
+2023-11-21,Karnataka,138.34
+2023-11-22,Karnataka,133.09
+2023-11-23,Karnataka,151.7
+2023-11-24,Karnataka,140.59
+2023-11-25,Karnataka,143.09
+2023-11-26,Karnataka,142.42
+2023-11-27,Karnataka,147.58
+2023-11-28,Karnataka,137.71
+2023-11-29,Karnataka,122.99
+2023-11-30,Karnataka,140.01
+2023-12-01,Karnataka,129.55
+2023-12-02,Karnataka,130.84
+2023-12-03,Karnataka,142.04
+2023-12-04,Karnataka,148.61
+2023-12-05,Karnataka,136.5
+2023-12-06,Karnataka,139.43
+2023-12-07,Karnataka,153.42
+2023-12-08,Karnataka,138.86
+2023-12-09,Karnataka,162.52
+2023-12-10,Karnataka,142.22
+2023-12-11,Karnataka,119.01
+2023-12-12,Karnataka,144.2
+2023-12-13,Karnataka,140.54
+2023-12-14,Karnataka,149.68
+2023-12-15,Karnataka,143.57
+2023-12-16,Karnataka,135.51
+2023-12-17,Karnataka,124.7
+2023-12-18,Karnataka,134.91
+2023-12-19,Karnataka,128.55
+2023-12-20,Karnataka,131.31
+2023-12-21,Karnataka,143.05
+2023-12-22,Karnataka,153.92
+2023-12-23,Karnataka,141.22
+2023-12-24,Karnataka,125.37
+2023-12-25,Karnataka,141.83
+2023-12-26,Karnataka,149.41
+2023-12-27,Karnataka,131.4
+2023-12-28,Karnataka,136.21
+2023-12-29,Karnataka,137.75
+2023-12-30,Karnataka,129.81
+2023-12-31,Karnataka,144.2
+2023-01-01,Delhi,181.31
+2023-01-02,Delhi,184.8
+2023-01-03,Delhi,191.38
+2023-01-04,Delhi,187.77
+2023-01-05,Delhi,187.86
+2023-01-06,Delhi,175.14
+2023-01-07,Delhi,202.03
+2023-01-08,Delhi,199.58
+2023-01-09,Delhi,179.26
+2023-01-10,Delhi,210.87
+2023-01-11,Delhi,213.17
+2023-01-12,Delhi,188.9
+2023-01-13,Delhi,208.13
+2023-01-14,Delhi,190.79
+2023-01-15,Delhi,198.39
+2023-01-16,Delhi,188.27
+2023-01-17,Delhi,218.83
+2023-01-18,Delhi,193.78
+2023-01-19,Delhi,198.06
+2023-01-20,Delhi,189.97
+2023-01-21,Delhi,215.52
+2023-01-22,Delhi,215.83
+2023-01-23,Delhi,213.33
+2023-01-24,Delhi,206.64
+2023-01-25,Delhi,190.88
+2023-01-26,Delhi,205.46
+2023-01-27,Delhi,197.17
+2023-01-28,Delhi,210.41
+2023-01-29,Delhi,208.5
+2023-01-30,Delhi,190.91
+2023-01-31,Delhi,206.93
+2023-02-01,Delhi,204.33
+2023-02-02,Delhi,169.83
+2023-02-03,Delhi,205.63
+2023-02-04,Delhi,193.36
+2023-02-05,Delhi,188.87
+2023-02-06,Delhi,189.35
+2023-02-07,Delhi,196.49
+2023-02-08,Delhi,202.7
+2023-02-09,Delhi,184.3
+2023-02-10,Delhi,199.9
+2023-02-11,Delhi,203.83
+2023-02-12,Delhi,216.73
+2023-02-13,Delhi,187.4
+2023-02-14,Delhi,194.73
+2023-02-15,Delhi,200.9
+2023-02-16,Delhi,209.81
+2023-02-17,Delhi,195.35
+2023-02-18,Delhi,210.43
+2023-02-19,Delhi,179.13
+2023-02-20,Delhi,186.02
+2023-02-21,Delhi,202.1
+2023-02-22,Delhi,184.56
+2023-02-23,Delhi,186.97
+2023-02-24,Delhi,193.5
+2023-02-25,Delhi,206.54
+2023-02-26,Delhi,179.92
+2023-02-27,Delhi,200.64
+2023-02-28,Delhi,209.32
+2023-03-01,Delhi,197.1
+2023-03-02,Delhi,195.42
+2023-03-03,Delhi,203.18
+2023-03-04,Delhi,197.29
+2023-03-05,Delhi,213.17
+2023-03-06,Delhi,188.21
+2023-03-07,Delhi,198.86
+2023-03-08,Delhi,201.49
+2023-03-09,Delhi,195.7
+2023-03-10,Delhi,170.83
+2023-03-11,Delhi,197.99
+2023-03-12,Delhi,208.66
+2023-03-13,Delhi,207.49
+2023-03-14,Delhi,203.31
+2023-03-15,Delhi,188.84
+2023-03-16,Delhi,203.83
+2023-03-17,Delhi,194.19
+2023-03-18,Delhi,203.52
+2023-03-19,Delhi,201.25
+2023-03-20,Delhi,190.33
+2023-03-21,Delhi,191.22
+2023-03-22,Delhi,203.75
+2023-03-23,Delhi,198.05
+2023-03-24,Delhi,191.91
+2023-03-25,Delhi,191.14
+2023-03-26,Delhi,197.38
+2023-03-27,Delhi,216.16
+2023-03-28,Delhi,195.27
+2023-03-29,Delhi,200.45
+2023-03-30,Delhi,201.66
+2023-03-31,Delhi,189.39
+2023-04-01,Delhi,183.12
+2023-04-02,Delhi,190.54
+2023-04-03,Delhi,203.33
+2023-04-04,Delhi,201.79
+2023-04-05,Delhi,208.0
+2023-04-06,Delhi,201.99
+2023-04-07,Delhi,199.99
+2023-04-08,Delhi,195.1
+2023-04-09,Delhi,210.04
+2023-04-10,Delhi,192.06
+2023-04-11,Delhi,190.2
+2023-04-12,Delhi,207.03
+2023-04-13,Delhi,188.08
+2023-04-14,Delhi,225.61
+2023-04-15,Delhi,202.32
+2023-04-16,Delhi,205.06
+2023-04-17,Delhi,193.55
+2023-04-18,Delhi,198.53
+2023-04-19,Delhi,197.47
+2023-04-20,Delhi,196.38
+2023-04-21,Delhi,208.18
+2023-04-22,Delhi,197.41
+2023-04-23,Delhi,212.14
+2023-04-24,Delhi,228.65
+2023-04-25,Delhi,199.12
+2023-04-26,Delhi,203.65
+2023-04-27,Delhi,205.98
+2023-04-28,Delhi,220.35
+2023-04-29,Delhi,201.46
+2023-04-30,Delhi,194.06
+2023-05-01,Delhi,189.74
+2023-05-02,Delhi,201.88
+2023-05-03,Delhi,198.03
+2023-05-04,Delhi,222.67
+2023-05-05,Delhi,220.32
+2023-05-06,Delhi,192.33
+2023-05-07,Delhi,195.62
+2023-05-08,Delhi,203.52
+2023-05-09,Delhi,216.81
+2023-05-10,Delhi,203.47
+2023-05-11,Delhi,196.48
+2023-05-12,Delhi,202.42
+2023-05-13,Delhi,196.78
+2023-05-14,Delhi,209.14
+2023-05-15,Delhi,196.08
+2023-05-16,Delhi,198.12
+2023-05-17,Delhi,214.9
+2023-05-18,Delhi,195.65
+2023-05-19,Delhi,188.93
+2023-05-20,Delhi,204.39
+2023-05-21,Delhi,199.89
+2023-05-22,Delhi,208.67
+2023-05-23,Delhi,206.78
+2023-05-24,Delhi,203.35
+2023-05-25,Delhi,203.11
+2023-05-26,Delhi,196.42
+2023-05-27,Delhi,204.66
+2023-05-28,Delhi,212.7
+2023-05-29,Delhi,194.2
+2023-05-30,Delhi,203.94
+2023-05-31,Delhi,214.43
+2023-06-01,Delhi,209.16
+2023-06-02,Delhi,217.25
+2023-06-03,Delhi,198.53
+2023-06-04,Delhi,185.96
+2023-06-05,Delhi,206.33
+2023-06-06,Delhi,208.0
+2023-06-07,Delhi,218.12
+2023-06-08,Delhi,216.37
+2023-06-09,Delhi,209.91
+2023-06-10,Delhi,212.25
+2023-06-11,Delhi,202.74
+2023-06-12,Delhi,192.52
+2023-06-13,Delhi,205.94
+2023-06-14,Delhi,214.64
+2023-06-15,Delhi,211.44
+2023-06-16,Delhi,213.27
+2023-06-17,Delhi,200.71
+2023-06-18,Delhi,202.38
+2023-06-19,Delhi,209.93
+2023-06-20,Delhi,199.68
+2023-06-21,Delhi,200.05
+2023-06-22,Delhi,208.24
+2023-06-23,Delhi,212.92
+2023-06-24,Delhi,203.37
+2023-06-25,Delhi,193.79
+2023-06-26,Delhi,198.12
+2023-06-27,Delhi,207.57
+2023-06-28,Delhi,207.5
+2023-06-29,Delhi,208.05
+2023-06-30,Delhi,210.91
+2023-07-01,Delhi,205.81
+2023-07-02,Delhi,208.46
+2023-07-03,Delhi,205.41
+2023-07-04,Delhi,217.4
+2023-07-05,Delhi,220.3
+2023-07-06,Delhi,194.14
+2023-07-07,Delhi,203.53
+2023-07-08,Delhi,206.46
+2023-07-09,Delhi,203.52
+2023-07-10,Delhi,224.18
+2023-07-11,Delhi,208.54
+2023-07-12,Delhi,198.3
+2023-07-13,Delhi,212.38
+2023-07-14,Delhi,209.18
+2023-07-15,Delhi,209.56
+2023-07-16,Delhi,224.66
+2023-07-17,Delhi,210.14
+2023-07-18,Delhi,203.65
+2023-07-19,Delhi,187.19
+2023-07-20,Delhi,205.14
+2023-07-21,Delhi,219.91
+2023-07-22,Delhi,205.99
+2023-07-23,Delhi,184.56
+2023-07-24,Delhi,202.03
+2023-07-25,Delhi,217.0
+2023-07-26,Delhi,212.58
+2023-07-27,Delhi,198.78
+2023-07-28,Delhi,201.58
+2023-07-29,Delhi,203.18
+2023-07-30,Delhi,200.72
+2023-07-31,Delhi,187.1
+2023-08-01,Delhi,215.09
+2023-08-02,Delhi,220.08
+2023-08-03,Delhi,192.38
+2023-08-04,Delhi,220.06
+2023-08-05,Delhi,206.65
+2023-08-06,Delhi,219.98
+2023-08-07,Delhi,208.16
+2023-08-08,Delhi,209.2
+2023-08-09,Delhi,211.62
+2023-08-10,Delhi,200.05
+2023-08-11,Delhi,219.95
+2023-08-12,Delhi,196.85
+2023-08-13,Delhi,204.09
+2023-08-14,Delhi,213.41
+2023-08-15,Delhi,203.13
+2023-08-16,Delhi,216.06
+2023-08-17,Delhi,222.09
+2023-08-18,Delhi,218.52
+2023-08-19,Delhi,189.08
+2023-08-20,Delhi,209.76
+2023-08-21,Delhi,218.84
+2023-08-22,Delhi,195.44
+2023-08-23,Delhi,215.9
+2023-08-24,Delhi,215.39
+2023-08-25,Delhi,196.65
+2023-08-26,Delhi,217.17
+2023-08-27,Delhi,211.61
+2023-08-28,Delhi,215.44
+2023-08-29,Delhi,199.33
+2023-08-30,Delhi,210.55
+2023-08-31,Delhi,192.06
+2023-09-01,Delhi,186.39
+2023-09-02,Delhi,210.62
+2023-09-03,Delhi,220.27
+2023-09-04,Delhi,211.85
+2023-09-05,Delhi,208.74
+2023-09-06,Delhi,207.56
+2023-09-07,Delhi,200.06
+2023-09-08,Delhi,207.33
+2023-09-09,Delhi,213.82
+2023-09-10,Delhi,205.3
+2023-09-11,Delhi,217.21
+2023-09-12,Delhi,211.72
+2023-09-13,Delhi,212.99
+2023-09-14,Delhi,218.76
+2023-09-15,Delhi,204.66
+2023-09-16,Delhi,216.58
+2023-09-17,Delhi,206.17
+2023-09-18,Delhi,213.49
+2023-09-19,Delhi,203.69
+2023-09-20,Delhi,201.1
+2023-09-21,Delhi,211.18
+2023-09-22,Delhi,191.46
+2023-09-23,Delhi,207.41
+2023-09-24,Delhi,194.36
+2023-09-25,Delhi,218.27
+2023-09-26,Delhi,221.03
+2023-09-27,Delhi,201.95
+2023-09-28,Delhi,214.93
+2023-09-29,Delhi,219.69
+2023-09-30,Delhi,219.78
+2023-10-01,Delhi,212.95
+2023-10-02,Delhi,218.21
+2023-10-03,Delhi,204.42
+2023-10-04,Delhi,211.8
+2023-10-05,Delhi,206.36
+2023-10-06,Delhi,203.74
+2023-10-07,Delhi,211.5
+2023-10-08,Delhi,214.67
+2023-10-09,Delhi,222.88
+2023-10-10,Delhi,213.95
+2023-10-11,Delhi,217.78
+2023-10-12,Delhi,217.94
+2023-10-13,Delhi,238.34
+2023-10-14,Delhi,193.42
+2023-10-15,Delhi,204.7
+2023-10-16,Delhi,226.37
+2023-10-17,Delhi,208.17
+2023-10-18,Delhi,220.6
+2023-10-19,Delhi,214.1
+2023-10-20,Delhi,232.9
+2023-10-21,Delhi,200.78
+2023-10-22,Delhi,224.18
+2023-10-23,Delhi,229.51
+2023-10-24,Delhi,201.93
+2023-10-25,Delhi,219.95
+2023-10-26,Delhi,202.53
+2023-10-27,Delhi,212.54
+2023-10-28,Delhi,209.72
+2023-10-29,Delhi,188.32
+2023-10-30,Delhi,216.64
+2023-10-31,Delhi,213.89
+2023-11-01,Delhi,227.3
+2023-11-02,Delhi,218.68
+2023-11-03,Delhi,235.53
+2023-11-04,Delhi,213.75
+2023-11-05,Delhi,211.68
+2023-11-06,Delhi,210.94
+2023-11-07,Delhi,208.44
+2023-11-08,Delhi,190.82
+2023-11-09,Delhi,210.75
+2023-11-10,Delhi,192.33
+2023-11-11,Delhi,217.58
+2023-11-12,Delhi,200.71
+2023-11-13,Delhi,204.23
+2023-11-14,Delhi,206.53
+2023-11-15,Delhi,211.23
+2023-11-16,Delhi,213.4
+2023-11-17,Delhi,224.23
+2023-11-18,Delhi,207.67
+2023-11-19,Delhi,218.3
+2023-11-20,Delhi,240.86
+2023-11-21,Delhi,217.38
+2023-11-22,Delhi,211.86
+2023-11-23,Delhi,205.93
+2023-11-24,Delhi,211.83
+2023-11-25,Delhi,204.97
+2023-11-26,Delhi,216.57
+2023-11-27,Delhi,214.97
+2023-11-28,Delhi,192.37
+2023-11-29,Delhi,213.86
+2023-11-30,Delhi,224.87
+2023-12-01,Delhi,210.17
+2023-12-02,Delhi,207.68
+2023-12-03,Delhi,200.49
+2023-12-04,Delhi,195.74
+2023-12-05,Delhi,222.69
+2023-12-06,Delhi,212.62
+2023-12-07,Delhi,222.21
+2023-12-08,Delhi,229.86
+2023-12-09,Delhi,223.81
+2023-12-10,Delhi,209.23
+2023-12-11,Delhi,216.16
+2023-12-12,Delhi,208.62
+2023-12-13,Delhi,207.74
+2023-12-14,Delhi,218.3
+2023-12-15,Delhi,206.61
+2023-12-16,Delhi,192.89
+2023-12-17,Delhi,206.16
+2023-12-18,Delhi,212.02
+2023-12-19,Delhi,230.36
+2023-12-20,Delhi,210.29
+2023-12-21,Delhi,220.38
+2023-12-22,Delhi,213.63
+2023-12-23,Delhi,227.63
+2023-12-24,Delhi,226.99
+2023-12-25,Delhi,227.24
+2023-12-26,Delhi,198.19
+2023-12-27,Delhi,217.65
+2023-12-28,Delhi,223.23
+2023-12-29,Delhi,219.51
+2023-12-30,Delhi,222.12
+2023-12-31,Delhi,216.39
+2023-01-01,Gujarat,106.77
+2023-01-02,Gujarat,113.94
+2023-01-03,Gujarat,112.24
+2023-01-04,Gujarat,113.09
+2023-01-05,Gujarat,95.62
+2023-01-06,Gujarat,109.0
+2023-01-07,Gujarat,115.47
+2023-01-08,Gujarat,116.2
+2023-01-09,Gujarat,104.38
+2023-01-10,Gujarat,127.37
+2023-01-11,Gujarat,106.1
+2023-01-12,Gujarat,124.51
+2023-01-13,Gujarat,119.14
+2023-01-14,Gujarat,108.47
+2023-01-15,Gujarat,132.74
+2023-01-16,Gujarat,103.1
+2023-01-17,Gujarat,124.28
+2023-01-18,Gujarat,125.15
+2023-01-19,Gujarat,108.5
+2023-01-20,Gujarat,129.18
+2023-01-21,Gujarat,112.81
+2023-01-22,Gujarat,118.25
+2023-01-23,Gujarat,118.03
+2023-01-24,Gujarat,114.13
+2023-01-25,Gujarat,123.64
+2023-01-26,Gujarat,123.52
+2023-01-27,Gujarat,98.16
+2023-01-28,Gujarat,128.74
+2023-01-29,Gujarat,99.13
+2023-01-30,Gujarat,126.13
+2023-01-31,Gujarat,127.13
+2023-02-01,Gujarat,105.01
+2023-02-02,Gujarat,111.86
+2023-02-03,Gujarat,104.97
+2023-02-04,Gujarat,113.93
+2023-02-05,Gujarat,113.06
+2023-02-06,Gujarat,123.99
+2023-02-07,Gujarat,129.35
+2023-02-08,Gujarat,130.26
+2023-02-09,Gujarat,110.73
+2023-02-10,Gujarat,114.32
+2023-02-11,Gujarat,99.63
+2023-02-12,Gujarat,108.46
+2023-02-13,Gujarat,126.22
+2023-02-14,Gujarat,132.79
+2023-02-15,Gujarat,104.34
+2023-02-16,Gujarat,110.82
+2023-02-17,Gujarat,116.53
+2023-02-18,Gujarat,119.65
+2023-02-19,Gujarat,108.81
+2023-02-20,Gujarat,121.2
+2023-02-21,Gujarat,112.28
+2023-02-22,Gujarat,116.93
+2023-02-23,Gujarat,122.59
+2023-02-24,Gujarat,117.24
+2023-02-25,Gujarat,112.87
+2023-02-26,Gujarat,116.19
+2023-02-27,Gujarat,116.46
+2023-02-28,Gujarat,113.7
+2023-03-01,Gujarat,114.87
+2023-03-02,Gujarat,133.5
+2023-03-03,Gujarat,123.17
+2023-03-04,Gujarat,114.67
+2023-03-05,Gujarat,124.64
+2023-03-06,Gujarat,114.39
+2023-03-07,Gujarat,129.52
+2023-03-08,Gujarat,121.54
+2023-03-09,Gujarat,116.82
+2023-03-10,Gujarat,122.43
+2023-03-11,Gujarat,102.3
+2023-03-12,Gujarat,106.79
+2023-03-13,Gujarat,106.18
+2023-03-14,Gujarat,119.6
+2023-03-15,Gujarat,135.55
+2023-03-16,Gujarat,140.59
+2023-03-17,Gujarat,124.72
+2023-03-18,Gujarat,123.4
+2023-03-19,Gujarat,100.43
+2023-03-20,Gujarat,113.07
+2023-03-21,Gujarat,110.68
+2023-03-22,Gujarat,112.4
+2023-03-23,Gujarat,116.98
+2023-03-24,Gujarat,114.0
+2023-03-25,Gujarat,98.98
+2023-03-26,Gujarat,126.31
+2023-03-27,Gujarat,108.16
+2023-03-28,Gujarat,121.33
+2023-03-29,Gujarat,139.73
+2023-03-30,Gujarat,109.86
+2023-03-31,Gujarat,93.8
+2023-04-01,Gujarat,116.3
+2023-04-02,Gujarat,130.22
+2023-04-03,Gujarat,138.85
+2023-04-04,Gujarat,107.03
+2023-04-05,Gujarat,124.35
+2023-04-06,Gujarat,114.78
+2023-04-07,Gujarat,118.43
+2023-04-08,Gujarat,145.99
+2023-04-09,Gujarat,104.57
+2023-04-10,Gujarat,122.19
+2023-04-11,Gujarat,124.39
+2023-04-12,Gujarat,130.62
+2023-04-13,Gujarat,120.8
+2023-04-14,Gujarat,122.95
+2023-04-15,Gujarat,116.01
+2023-04-16,Gujarat,122.67
+2023-04-17,Gujarat,116.61
+2023-04-18,Gujarat,126.31
+2023-04-19,Gujarat,116.45
+2023-04-20,Gujarat,123.97
+2023-04-21,Gujarat,119.97
+2023-04-22,Gujarat,131.57
+2023-04-23,Gujarat,119.85
+2023-04-24,Gujarat,102.69
+2023-04-25,Gujarat,133.1
+2023-04-26,Gujarat,111.48
+2023-04-27,Gujarat,114.05
+2023-04-28,Gujarat,114.69
+2023-04-29,Gujarat,134.44
+2023-04-30,Gujarat,99.4
+2023-05-01,Gujarat,152.18
+2023-05-02,Gujarat,131.42
+2023-05-03,Gujarat,123.15
+2023-05-04,Gujarat,120.42
+2023-05-05,Gujarat,123.88
+2023-05-06,Gujarat,126.29
+2023-05-07,Gujarat,127.59
+2023-05-08,Gujarat,126.75
+2023-05-09,Gujarat,122.14
+2023-05-10,Gujarat,119.33
+2023-05-11,Gujarat,119.84
+2023-05-12,Gujarat,119.46
+2023-05-13,Gujarat,132.8
+2023-05-14,Gujarat,127.46
+2023-05-15,Gujarat,92.17
+2023-05-16,Gujarat,128.19
+2023-05-17,Gujarat,123.63
+2023-05-18,Gujarat,121.55
+2023-05-19,Gujarat,117.91
+2023-05-20,Gujarat,133.09
+2023-05-21,Gujarat,131.38
+2023-05-22,Gujarat,114.23
+2023-05-23,Gujarat,126.09
+2023-05-24,Gujarat,112.35
+2023-05-25,Gujarat,108.33
+2023-05-26,Gujarat,115.91
+2023-05-27,Gujarat,130.86
+2023-05-28,Gujarat,131.82
+2023-05-29,Gujarat,127.48
+2023-05-30,Gujarat,129.65
+2023-05-31,Gujarat,127.62
+2023-06-01,Gujarat,116.1
+2023-06-02,Gujarat,126.88
+2023-06-03,Gujarat,130.62
+2023-06-04,Gujarat,130.22
+2023-06-05,Gujarat,134.62
+2023-06-06,Gujarat,129.87
+2023-06-07,Gujarat,126.35
+2023-06-08,Gujarat,133.6
+2023-06-09,Gujarat,122.68
+2023-06-10,Gujarat,114.19
+2023-06-11,Gujarat,121.43
+2023-06-12,Gujarat,115.67
+2023-06-13,Gujarat,116.42
+2023-06-14,Gujarat,121.78
+2023-06-15,Gujarat,115.36
+2023-06-16,Gujarat,120.25
+2023-06-17,Gujarat,104.45
+2023-06-18,Gujarat,125.58
+2023-06-19,Gujarat,123.51
+2023-06-20,Gujarat,115.38
+2023-06-21,Gujarat,130.2
+2023-06-22,Gujarat,133.04
+2023-06-23,Gujarat,107.64
+2023-06-24,Gujarat,116.15
+2023-06-25,Gujarat,116.14
+2023-06-26,Gujarat,114.49
+2023-06-27,Gujarat,132.23
+2023-06-28,Gujarat,122.06
+2023-06-29,Gujarat,121.4
+2023-06-30,Gujarat,104.07
+2023-07-01,Gujarat,130.51
+2023-07-02,Gujarat,111.82
+2023-07-03,Gujarat,124.87
+2023-07-04,Gujarat,127.1
+2023-07-05,Gujarat,137.99
+2023-07-06,Gujarat,111.35
+2023-07-07,Gujarat,94.29
+2023-07-08,Gujarat,126.38
+2023-07-09,Gujarat,142.6
+2023-07-10,Gujarat,137.04
+2023-07-11,Gujarat,126.8
+2023-07-12,Gujarat,119.85
+2023-07-13,Gujarat,132.89
+2023-07-14,Gujarat,115.14
+2023-07-15,Gujarat,129.69
+2023-07-16,Gujarat,130.04
+2023-07-17,Gujarat,135.64
+2023-07-18,Gujarat,152.69
+2023-07-19,Gujarat,129.07
+2023-07-20,Gujarat,120.11
+2023-07-21,Gujarat,125.0
+2023-07-22,Gujarat,107.62
+2023-07-23,Gujarat,118.42
+2023-07-24,Gujarat,121.33
+2023-07-25,Gujarat,120.24
+2023-07-26,Gujarat,127.06
+2023-07-27,Gujarat,117.36
+2023-07-28,Gujarat,136.85
+2023-07-29,Gujarat,125.7
+2023-07-30,Gujarat,125.66
+2023-07-31,Gujarat,122.53
+2023-08-01,Gujarat,127.41
+2023-08-02,Gujarat,134.17
+2023-08-03,Gujarat,117.3
+2023-08-04,Gujarat,119.45
+2023-08-05,Gujarat,123.04
+2023-08-06,Gujarat,112.68
+2023-08-07,Gujarat,118.0
+2023-08-08,Gujarat,121.48
+2023-08-09,Gujarat,135.05
+2023-08-10,Gujarat,128.98
+2023-08-11,Gujarat,128.35
+2023-08-12,Gujarat,134.98
+2023-08-13,Gujarat,125.15
+2023-08-14,Gujarat,130.48
+2023-08-15,Gujarat,125.6
+2023-08-16,Gujarat,129.34
+2023-08-17,Gujarat,120.91
+2023-08-18,Gujarat,102.41
+2023-08-19,Gujarat,125.51
+2023-08-20,Gujarat,141.13
+2023-08-21,Gujarat,136.22
+2023-08-22,Gujarat,136.67
+2023-08-23,Gujarat,139.43
+2023-08-24,Gujarat,128.01
+2023-08-25,Gujarat,129.15
+2023-08-26,Gujarat,121.06
+2023-08-27,Gujarat,124.13
+2023-08-28,Gujarat,133.5
+2023-08-29,Gujarat,139.44
+2023-08-30,Gujarat,126.06
+2023-08-31,Gujarat,123.01
+2023-09-01,Gujarat,127.57
+2023-09-02,Gujarat,133.63
+2023-09-03,Gujarat,113.24
+2023-09-04,Gujarat,104.77
+2023-09-05,Gujarat,122.28
+2023-09-06,Gujarat,115.63
+2023-09-07,Gujarat,122.81
+2023-09-08,Gujarat,126.47
+2023-09-09,Gujarat,123.47
+2023-09-10,Gujarat,142.58
+2023-09-11,Gujarat,131.38
+2023-09-12,Gujarat,131.17
+2023-09-13,Gujarat,134.45
+2023-09-14,Gujarat,116.89
+2023-09-15,Gujarat,138.73
+2023-09-16,Gujarat,127.63
+2023-09-17,Gujarat,135.15
+2023-09-18,Gujarat,117.78
+2023-09-19,Gujarat,113.02
+2023-09-20,Gujarat,136.79
+2023-09-21,Gujarat,132.43
+2023-09-22,Gujarat,119.7
+2023-09-23,Gujarat,120.08
+2023-09-24,Gujarat,140.08
+2023-09-25,Gujarat,116.99
+2023-09-26,Gujarat,145.37
+2023-09-27,Gujarat,119.99
+2023-09-28,Gujarat,135.43
+2023-09-29,Gujarat,125.82
+2023-09-30,Gujarat,135.19
+2023-10-01,Gujarat,123.77
+2023-10-02,Gujarat,127.64
+2023-10-03,Gujarat,129.73
+2023-10-04,Gujarat,119.36
+2023-10-05,Gujarat,136.84
+2023-10-06,Gujarat,124.36
+2023-10-07,Gujarat,127.26
+2023-10-08,Gujarat,119.65
+2023-10-09,Gujarat,104.03
+2023-10-10,Gujarat,127.8
+2023-10-11,Gujarat,153.89
+2023-10-12,Gujarat,137.66
+2023-10-13,Gujarat,129.68
+2023-10-14,Gujarat,127.3
+2023-10-15,Gujarat,130.21
+2023-10-16,Gujarat,135.51
+2023-10-17,Gujarat,118.28
+2023-10-18,Gujarat,141.29
+2023-10-19,Gujarat,137.36
+2023-10-20,Gujarat,137.44
+2023-10-21,Gujarat,134.7
+2023-10-22,Gujarat,130.56
+2023-10-23,Gujarat,137.15
+2023-10-24,Gujarat,136.4
+2023-10-25,Gujarat,126.99
+2023-10-26,Gujarat,124.85
+2023-10-27,Gujarat,131.66
+2023-10-28,Gujarat,146.19
+2023-10-29,Gujarat,118.36
+2023-10-30,Gujarat,116.13
+2023-10-31,Gujarat,132.51
+2023-11-01,Gujarat,131.43
+2023-11-02,Gujarat,132.71
+2023-11-03,Gujarat,133.47
+2023-11-04,Gujarat,128.85
+2023-11-05,Gujarat,146.04
+2023-11-06,Gujarat,115.18
+2023-11-07,Gujarat,122.96
+2023-11-08,Gujarat,130.27
+2023-11-09,Gujarat,114.92
+2023-11-10,Gujarat,129.65
+2023-11-11,Gujarat,148.08
+2023-11-12,Gujarat,131.73
+2023-11-13,Gujarat,133.88
+2023-11-14,Gujarat,119.03
+2023-11-15,Gujarat,125.52
+2023-11-16,Gujarat,127.99
+2023-11-17,Gujarat,128.62
+2023-11-18,Gujarat,144.67
+2023-11-19,Gujarat,137.48
+2023-11-20,Gujarat,120.85
+2023-11-21,Gujarat,134.48
+2023-11-22,Gujarat,137.05
+2023-11-23,Gujarat,143.53
+2023-11-24,Gujarat,147.99
+2023-11-25,Gujarat,122.08
+2023-11-26,Gujarat,124.18
+2023-11-27,Gujarat,119.77
+2023-11-28,Gujarat,130.06
+2023-11-29,Gujarat,137.12
+2023-11-30,Gujarat,142.38
+2023-12-01,Gujarat,131.81
+2023-12-02,Gujarat,129.42
+2023-12-03,Gujarat,134.19
+2023-12-04,Gujarat,124.38
+2023-12-05,Gujarat,153.68
+2023-12-06,Gujarat,116.76
+2023-12-07,Gujarat,134.74
+2023-12-08,Gujarat,153.19
+2023-12-09,Gujarat,133.07
+2023-12-10,Gujarat,131.16
+2023-12-11,Gujarat,129.54
+2023-12-12,Gujarat,131.37
+2023-12-13,Gujarat,146.95
+2023-12-14,Gujarat,111.16
+2023-12-15,Gujarat,148.67
+2023-12-16,Gujarat,119.15
+2023-12-17,Gujarat,130.78
+2023-12-18,Gujarat,129.21
+2023-12-19,Gujarat,139.44
+2023-12-20,Gujarat,117.63
+2023-12-21,Gujarat,138.29
+2023-12-22,Gujarat,153.96
+2023-12-23,Gujarat,120.14
+2023-12-24,Gujarat,135.73
+2023-12-25,Gujarat,127.26
+2023-12-26,Gujarat,138.2
+2023-12-27,Gujarat,134.19
+2023-12-28,Gujarat,127.63
+2023-12-29,Gujarat,138.98
+2023-12-30,Gujarat,152.2
+2023-12-31,Gujarat,132.3
+2023-01-01,West Bengal,138.66
+2023-01-02,West Bengal,136.54
+2023-01-03,West Bengal,127.17
+2023-01-04,West Bengal,112.87
+2023-01-05,West Bengal,124.89
+2023-01-06,West Bengal,140.63
+2023-01-07,West Bengal,131.25
+2023-01-08,West Bengal,123.04
+2023-01-09,West Bengal,131.46
+2023-01-10,West Bengal,112.53
+2023-01-11,West Bengal,118.33
+2023-01-12,West Bengal,114.5
+2023-01-13,West Bengal,130.09
+2023-01-14,West Bengal,132.59
+2023-01-15,West Bengal,123.97
+2023-01-16,West Bengal,116.83
+2023-01-17,West Bengal,125.42
+2023-01-18,West Bengal,120.8
+2023-01-19,West Bengal,117.76
+2023-01-20,West Bengal,129.17
+2023-01-21,West Bengal,118.25
+2023-01-22,West Bengal,110.22
+2023-01-23,West Bengal,112.5
+2023-01-24,West Bengal,109.97
+2023-01-25,West Bengal,128.53
+2023-01-26,West Bengal,127.61
+2023-01-27,West Bengal,127.17
+2023-01-28,West Bengal,132.09
+2023-01-29,West Bengal,138.19
+2023-01-30,West Bengal,120.4
+2023-01-31,West Bengal,130.45
+2023-02-01,West Bengal,110.64
+2023-02-02,West Bengal,140.28
+2023-02-03,West Bengal,114.1
+2023-02-04,West Bengal,119.5
+2023-02-05,West Bengal,120.68
+2023-02-06,West Bengal,111.45
+2023-02-07,West Bengal,127.09
+2023-02-08,West Bengal,128.96
+2023-02-09,West Bengal,124.98
+2023-02-10,West Bengal,111.53
+2023-02-11,West Bengal,146.82
+2023-02-12,West Bengal,132.53
+2023-02-13,West Bengal,153.44
+2023-02-14,West Bengal,119.1
+2023-02-15,West Bengal,136.79
+2023-02-16,West Bengal,135.05
+2023-02-17,West Bengal,124.41
+2023-02-18,West Bengal,141.48
+2023-02-19,West Bengal,123.37
+2023-02-20,West Bengal,123.87
+2023-02-21,West Bengal,92.82
+2023-02-22,West Bengal,131.68
+2023-02-23,West Bengal,114.39
+2023-02-24,West Bengal,122.19
+2023-02-25,West Bengal,117.49
+2023-02-26,West Bengal,124.15
+2023-02-27,West Bengal,132.3
+2023-02-28,West Bengal,128.03
+2023-03-01,West Bengal,135.07
+2023-03-02,West Bengal,140.69
+2023-03-03,West Bengal,124.4
+2023-03-04,West Bengal,123.35
+2023-03-05,West Bengal,137.77
+2023-03-06,West Bengal,138.62
+2023-03-07,West Bengal,135.71
+2023-03-08,West Bengal,118.84
+2023-03-09,West Bengal,132.64
+2023-03-10,West Bengal,129.57
+2023-03-11,West Bengal,139.05
+2023-03-12,West Bengal,122.85
+2023-03-13,West Bengal,111.97
+2023-03-14,West Bengal,135.59
+2023-03-15,West Bengal,103.16
+2023-03-16,West Bengal,121.48
+2023-03-17,West Bengal,118.62
+2023-03-18,West Bengal,118.61
+2023-03-19,West Bengal,121.47
+2023-03-20,West Bengal,141.19
+2023-03-21,West Bengal,137.28
+2023-03-22,West Bengal,126.61
+2023-03-23,West Bengal,140.52
+2023-03-24,West Bengal,118.62
+2023-03-25,West Bengal,117.31
+2023-03-26,West Bengal,137.99
+2023-03-27,West Bengal,135.2
+2023-03-28,West Bengal,124.86
+2023-03-29,West Bengal,118.16
+2023-03-30,West Bengal,144.17
+2023-03-31,West Bengal,112.42
+2023-04-01,West Bengal,123.69
+2023-04-02,West Bengal,132.02
+2023-04-03,West Bengal,147.81
+2023-04-04,West Bengal,133.67
+2023-04-05,West Bengal,134.7
+2023-04-06,West Bengal,124.26
+2023-04-07,West Bengal,135.69
+2023-04-08,West Bengal,131.12
+2023-04-09,West Bengal,114.23
+2023-04-10,West Bengal,138.1
+2023-04-11,West Bengal,139.93
+2023-04-12,West Bengal,138.32
+2023-04-13,West Bengal,130.67
+2023-04-14,West Bengal,120.83
+2023-04-15,West Bengal,107.36
+2023-04-16,West Bengal,132.07
+2023-04-17,West Bengal,141.38
+2023-04-18,West Bengal,140.57
+2023-04-19,West Bengal,138.83
+2023-04-20,West Bengal,129.98
+2023-04-21,West Bengal,141.65
+2023-04-22,West Bengal,140.07
+2023-04-23,West Bengal,126.66
+2023-04-24,West Bengal,137.71
+2023-04-25,West Bengal,125.64
+2023-04-26,West Bengal,136.45
+2023-04-27,West Bengal,118.12
+2023-04-28,West Bengal,118.94
+2023-04-29,West Bengal,141.8
+2023-04-30,West Bengal,140.65
+2023-05-01,West Bengal,137.66
+2023-05-02,West Bengal,132.26
+2023-05-03,West Bengal,107.52
+2023-05-04,West Bengal,130.74
+2023-05-05,West Bengal,136.09
+2023-05-06,West Bengal,126.25
+2023-05-07,West Bengal,124.53
+2023-05-08,West Bengal,146.16
+2023-05-09,West Bengal,131.16
+2023-05-10,West Bengal,136.37
+2023-05-11,West Bengal,139.62
+2023-05-12,West Bengal,121.92
+2023-05-13,West Bengal,133.92
+2023-05-14,West Bengal,145.24
+2023-05-15,West Bengal,150.29
+2023-05-16,West Bengal,132.55
+2023-05-17,West Bengal,129.83
+2023-05-18,West Bengal,134.95
+2023-05-19,West Bengal,134.75
+2023-05-20,West Bengal,146.24
+2023-05-21,West Bengal,122.46
+2023-05-22,West Bengal,129.68
+2023-05-23,West Bengal,121.36
+2023-05-24,West Bengal,122.47
+2023-05-25,West Bengal,136.41
+2023-05-26,West Bengal,140.8
+2023-05-27,West Bengal,126.26
+2023-05-28,West Bengal,140.53
+2023-05-29,West Bengal,143.98
+2023-05-30,West Bengal,152.27
+2023-05-31,West Bengal,133.67
+2023-06-01,West Bengal,126.63
+2023-06-02,West Bengal,123.06
+2023-06-03,West Bengal,122.12
+2023-06-04,West Bengal,145.69
+2023-06-05,West Bengal,118.1
+2023-06-06,West Bengal,145.48
+2023-06-07,West Bengal,124.68
+2023-06-08,West Bengal,126.56
+2023-06-09,West Bengal,131.95
+2023-06-10,West Bengal,126.49
+2023-06-11,West Bengal,142.9
+2023-06-12,West Bengal,151.77
+2023-06-13,West Bengal,127.12
+2023-06-14,West Bengal,129.42
+2023-06-15,West Bengal,132.17
+2023-06-16,West Bengal,139.27
+2023-06-17,West Bengal,132.38
+2023-06-18,West Bengal,147.84
+2023-06-19,West Bengal,145.49
+2023-06-20,West Bengal,122.22
+2023-06-21,West Bengal,139.34
+2023-06-22,West Bengal,149.39
+2023-06-23,West Bengal,129.29
+2023-06-24,West Bengal,131.35
+2023-06-25,West Bengal,129.07
+2023-06-26,West Bengal,129.33
+2023-06-27,West Bengal,117.77
+2023-06-28,West Bengal,121.23
+2023-06-29,West Bengal,135.34
+2023-06-30,West Bengal,149.76
+2023-07-01,West Bengal,128.55
+2023-07-02,West Bengal,128.31
+2023-07-03,West Bengal,151.8
+2023-07-04,West Bengal,123.76
+2023-07-05,West Bengal,118.29
+2023-07-06,West Bengal,126.67
+2023-07-07,West Bengal,128.38
+2023-07-08,West Bengal,117.59
+2023-07-09,West Bengal,133.84
+2023-07-10,West Bengal,144.66
+2023-07-11,West Bengal,122.37
+2023-07-12,West Bengal,136.16
+2023-07-13,West Bengal,139.3
+2023-07-14,West Bengal,134.56
+2023-07-15,West Bengal,137.31
+2023-07-16,West Bengal,137.48
+2023-07-17,West Bengal,127.43
+2023-07-18,West Bengal,150.6
+2023-07-19,West Bengal,148.15
+2023-07-20,West Bengal,147.62
+2023-07-21,West Bengal,145.91
+2023-07-22,West Bengal,120.08
+2023-07-23,West Bengal,145.15
+2023-07-24,West Bengal,142.5
+2023-07-25,West Bengal,120.63
+2023-07-26,West Bengal,133.9
+2023-07-27,West Bengal,138.88
+2023-07-28,West Bengal,152.81
+2023-07-29,West Bengal,143.46
+2023-07-30,West Bengal,127.63
+2023-07-31,West Bengal,153.28
+2023-08-01,West Bengal,136.82
+2023-08-02,West Bengal,133.88
+2023-08-03,West Bengal,133.22
+2023-08-04,West Bengal,120.31
+2023-08-05,West Bengal,135.5
+2023-08-06,West Bengal,141.63
+2023-08-07,West Bengal,132.86
+2023-08-08,West Bengal,140.97
+2023-08-09,West Bengal,128.18
+2023-08-10,West Bengal,135.47
+2023-08-11,West Bengal,140.1
+2023-08-12,West Bengal,138.88
+2023-08-13,West Bengal,120.99
+2023-08-14,West Bengal,132.71
+2023-08-15,West Bengal,153.93
+2023-08-16,West Bengal,132.28
+2023-08-17,West Bengal,137.42
+2023-08-18,West Bengal,136.45
+2023-08-19,West Bengal,153.05
+2023-08-20,West Bengal,150.33
+2023-08-21,West Bengal,145.56
+2023-08-22,West Bengal,127.8
+2023-08-23,West Bengal,141.18
+2023-08-24,West Bengal,143.33
+2023-08-25,West Bengal,130.72
+2023-08-26,West Bengal,129.05
+2023-08-27,West Bengal,154.86
+2023-08-28,West Bengal,134.86
+2023-08-29,West Bengal,154.07
+2023-08-30,West Bengal,147.95
+2023-08-31,West Bengal,142.11
+2023-09-01,West Bengal,142.61
+2023-09-02,West Bengal,124.14
+2023-09-03,West Bengal,140.26
+2023-09-04,West Bengal,152.42
+2023-09-05,West Bengal,145.12
+2023-09-06,West Bengal,139.9
+2023-09-07,West Bengal,155.53
+2023-09-08,West Bengal,136.62
+2023-09-09,West Bengal,132.33
+2023-09-10,West Bengal,140.12
+2023-09-11,West Bengal,146.3
+2023-09-12,West Bengal,121.51
+2023-09-13,West Bengal,141.59
+2023-09-14,West Bengal,146.9
+2023-09-15,West Bengal,136.16
+2023-09-16,West Bengal,149.98
+2023-09-17,West Bengal,145.38
+2023-09-18,West Bengal,160.43
+2023-09-19,West Bengal,131.57
+2023-09-20,West Bengal,147.44
+2023-09-21,West Bengal,129.01
+2023-09-22,West Bengal,123.09
+2023-09-23,West Bengal,118.94
+2023-09-24,West Bengal,144.73
+2023-09-25,West Bengal,141.25
+2023-09-26,West Bengal,134.67
+2023-09-27,West Bengal,121.78
+2023-09-28,West Bengal,132.67
+2023-09-29,West Bengal,139.67
+2023-09-30,West Bengal,147.61
+2023-10-01,West Bengal,139.57
+2023-10-02,West Bengal,142.31
+2023-10-03,West Bengal,136.08
+2023-10-04,West Bengal,157.39
+2023-10-05,West Bengal,129.77
+2023-10-06,West Bengal,133.02
+2023-10-07,West Bengal,135.14
+2023-10-08,West Bengal,145.55
+2023-10-09,West Bengal,129.78
+2023-10-10,West Bengal,141.59
+2023-10-11,West Bengal,141.93
+2023-10-12,West Bengal,133.39
+2023-10-13,West Bengal,143.69
+2023-10-14,West Bengal,130.37
+2023-10-15,West Bengal,129.33
+2023-10-16,West Bengal,141.55
+2023-10-17,West Bengal,124.02
+2023-10-18,West Bengal,119.22
+2023-10-19,West Bengal,146.05
+2023-10-20,West Bengal,151.27
+2023-10-21,West Bengal,136.16
+2023-10-22,West Bengal,134.21
+2023-10-23,West Bengal,151.0
+2023-10-24,West Bengal,129.54
+2023-10-25,West Bengal,127.42
+2023-10-26,West Bengal,148.18
+2023-10-27,West Bengal,141.25
+2023-10-28,West Bengal,151.87
+2023-10-29,West Bengal,119.87
+2023-10-30,West Bengal,127.32
+2023-10-31,West Bengal,141.53
+2023-11-01,West Bengal,145.61
+2023-11-02,West Bengal,149.96
+2023-11-03,West Bengal,143.3
+2023-11-04,West Bengal,143.25
+2023-11-05,West Bengal,137.76
+2023-11-06,West Bengal,157.62
+2023-11-07,West Bengal,130.74
+2023-11-08,West Bengal,145.41
+2023-11-09,West Bengal,132.0
+2023-11-10,West Bengal,147.28
+2023-11-11,West Bengal,131.62
+2023-11-12,West Bengal,149.48
+2023-11-13,West Bengal,143.22
+2023-11-14,West Bengal,159.6
+2023-11-15,West Bengal,139.4
+2023-11-16,West Bengal,146.51
+2023-11-17,West Bengal,134.52
+2023-11-18,West Bengal,139.49
+2023-11-19,West Bengal,143.48
+2023-11-20,West Bengal,127.21
+2023-11-21,West Bengal,128.36
+2023-11-22,West Bengal,148.59
+2023-11-23,West Bengal,141.19
+2023-11-24,West Bengal,136.77
+2023-11-25,West Bengal,135.39
+2023-11-26,West Bengal,135.83
+2023-11-27,West Bengal,143.99
+2023-11-28,West Bengal,147.37
+2023-11-29,West Bengal,122.05
+2023-11-30,West Bengal,157.16
+2023-12-01,West Bengal,156.5
+2023-12-02,West Bengal,119.83
+2023-12-03,West Bengal,154.05
+2023-12-04,West Bengal,153.8
+2023-12-05,West Bengal,143.31
+2023-12-06,West Bengal,130.39
+2023-12-07,West Bengal,153.57
+2023-12-08,West Bengal,141.06
+2023-12-09,West Bengal,149.01
+2023-12-10,West Bengal,165.77
+2023-12-11,West Bengal,146.15
+2023-12-12,West Bengal,134.52
+2023-12-13,West Bengal,140.39
+2023-12-14,West Bengal,135.91
+2023-12-15,West Bengal,148.19
+2023-12-16,West Bengal,135.85
+2023-12-17,West Bengal,139.24
+2023-12-18,West Bengal,131.18
+2023-12-19,West Bengal,142.75
+2023-12-20,West Bengal,145.9
+2023-12-21,West Bengal,117.34
+2023-12-22,West Bengal,146.84
+2023-12-23,West Bengal,143.84
+2023-12-24,West Bengal,136.7
+2023-12-25,West Bengal,164.69
+2023-12-26,West Bengal,154.04
+2023-12-27,West Bengal,133.55
+2023-12-28,West Bengal,152.95
+2023-12-29,West Bengal,157.07
+2023-12-30,West Bengal,146.0
+2023-12-31,West Bengal,148.35
